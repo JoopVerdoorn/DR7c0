@@ -1,0 +1,4195 @@
+{
+  "settings" : [ {
+    "key" : "pDummysetting4version",
+    "valueType" : "boolean",
+    "defaultValue" : true,
+    "configTitle" : "lDummysetting4version",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pBlackBackground",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "lBlackBackground",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pLinecolor",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "lLinecolor",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lLinecolorGreen",
+      "value" : 0
+    }, {
+      "display" : "lLinecolorBlue",
+      "value" : 1
+    }, {
+      "display" : "lLinecolorGray",
+      "value" : 2
+    }, {
+      "display" : "lLinecolorWhite",
+      "value" : 3
+    }, {
+      "display" : "lLinecolorPurple",
+      "value" : 4
+    }, {
+      "display" : "lLinecolorRed",
+      "value" : 5
+    }, {
+      "display" : "lLinecolorBlack",
+      "value" : 6
+    }, {
+      "display" : "lLinecolorDarkBlue",
+      "value" : 7
+    }, {
+      "display" : "lLinecolorYellow",
+      "value" : 8
+    }, {
+      "display" : "lLinecolorOrange",
+      "value" : 9
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pBacklight",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "lBacklight",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pRoundedPace",
+    "valueType" : "boolean",
+    "defaultValue" : true,
+    "configTitle" : "lRoundedPace",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "ptempunits",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "ltempunits",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pTempeCalibration",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "lTempeCalibration",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pETAfromLap",
+    "valueType" : "boolean",
+    "defaultValue" : true,
+    "configTitle" : "lETAfromLap",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "p10Powerzones",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "l10Powerzones",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pPowerZones",
+    "valueType" : "string",
+    "defaultValue" : "184:Z1:227:Z2:255:Z3:284:Z4:326:Z5:369",
+    "configTitle" : "lPowerZones",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pPPPowerZones",
+    "valueType" : "string",
+    "defaultValue" : "180:Z1:210:Z2:240:Z3:270:Z4:300:Z5:330:Z6:360:Z7:390:Z8:420:Z9:450:Z10:480",
+    "configTitle" : "lPPPowerZones",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pFTP",
+    "valueType" : "number",
+    "defaultValue" : 250,
+    "configTitle" : "lFTP",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pCP",
+    "valueType" : "number",
+    "defaultValue" : 250,
+    "configTitle" : "lCP",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pPowerTarget",
+    "valueType" : "number",
+    "defaultValue" : 225,
+    "configTitle" : "lPowerTarget",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pOnlyPwrCorrFactor",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "lOnlyPwrCorrFactor",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pPwrTempcorrect",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "lPwrTempcorrect",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lNoPwrTempcorrect",
+      "value" : 0
+    }, {
+      "display" : "lTempePwrTempcorrect",
+      "value" : 1
+    }, {
+      "display" : "lManPwrTempcorrect",
+      "value" : 2
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pFTPTemp",
+    "valueType" : "number",
+    "defaultValue" : 20,
+    "configTitle" : "lFTPTemp",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pManTemp",
+    "valueType" : "number",
+    "defaultValue" : 20,
+    "configTitle" : "lManTemp",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pPwrHumidcorrect",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "lPwrHumidcorrect",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lNoPwrHumidcorrect",
+      "value" : 0
+    }, {
+      "display" : "lManPwrHumidcorrect",
+      "value" : 2
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pFTPHumid",
+    "valueType" : "number",
+    "defaultValue" : 70,
+    "configTitle" : "lFTPHumid",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pRealHumid",
+    "valueType" : "number",
+    "defaultValue" : 70,
+    "configTitle" : "lRealHumid",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pPwrAlticorrect",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "lPwrAlticorrect",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lNoPwrAlticorrect",
+      "value" : 0
+    }, {
+      "display" : "lPwrAlticorrect",
+      "value" : 1
+    }, {
+      "display" : "lManPwrAlticorrect",
+      "value" : 2
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pFTPAltitude",
+    "valueType" : "number",
+    "defaultValue" : 200,
+    "configTitle" : "lFTPAltitude",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pRealAltitude",
+    "valueType" : "number",
+    "defaultValue" : 200,
+    "configTitle" : "lRealAltitude",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pWeight",
+    "valueType" : "number",
+    "defaultValue" : 70,
+    "configTitle" : "lWeight",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pRequiredPower",
+    "valueType" : "string",
+    "defaultValue" : "000:999",
+    "configTitle" : "lRequiredPower",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "poverruleWourkout",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "loverruleWourkout",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pWarningFreq",
+    "valueType" : "number",
+    "defaultValue" : 5,
+    "configTitle" : "lWarningFreq",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pAlertbeep",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "lAlertbeep",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pLapPwr4alerts",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "lLapPwr4alerts",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lCurrentPoweralert",
+      "value" : 0
+    }, {
+      "display" : "l3secPoweralert",
+      "value" : 1
+    }, {
+      "display" : "l5secPoweralert",
+      "value" : 2
+    }, {
+      "display" : "l10secPoweralert",
+      "value" : 3
+    }, {
+      "display" : "l300secPoweralert",
+      "value" : 4
+    }, {
+      "display" : "lLapPoweralert",
+      "value" : 5
+    }, {
+      "display" : "lAveragePoweralert",
+      "value" : 6
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pFontalertColorLow",
+    "valueType" : "number",
+    "defaultValue" : 5,
+    "configTitle" : "lFontalertColorLow",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lFontalertGreen",
+      "value" : 0
+    }, {
+      "display" : "lFontalertBlue",
+      "value" : 1
+    }, {
+      "display" : "lFontalertGray",
+      "value" : 2
+    }, {
+      "display" : "lFontalertWhite",
+      "value" : 3
+    }, {
+      "display" : "lFontalertPurple",
+      "value" : 4
+    }, {
+      "display" : "lFontalertRed",
+      "value" : 5
+    }, {
+      "display" : "lFontalertBlack",
+      "value" : 6
+    }, {
+      "display" : "lFontalertDarkBlue",
+      "value" : 7
+    }, {
+      "display" : "lFontalertYellow",
+      "value" : 8
+    }, {
+      "display" : "lFontalertOrange",
+      "value" : 9
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pFontalertColorHigh",
+    "valueType" : "number",
+    "defaultValue" : 4,
+    "configTitle" : "lFontalertColorHigh",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lFontalertGreen",
+      "value" : 0
+    }, {
+      "display" : "lFontalertBlue",
+      "value" : 1
+    }, {
+      "display" : "lFontalertGray",
+      "value" : 2
+    }, {
+      "display" : "lFontalertWhite",
+      "value" : 3
+    }, {
+      "display" : "lFontalertPurple",
+      "value" : 4
+    }, {
+      "display" : "lFontalertRed",
+      "value" : 5
+    }, {
+      "display" : "lFontalertBlack",
+      "value" : 6
+    }, {
+      "display" : "lFontalertDarkBlue",
+      "value" : 7
+    }, {
+      "display" : "lFontalertYellow",
+      "value" : 8
+    }, {
+      "display" : "lFontalertOrange",
+      "value" : 9
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pVertgradeDist",
+    "valueType" : "number",
+    "defaultValue" : 100,
+    "configTitle" : "lVertgradeDist",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : "lVertgradeDisterror",
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pRacedistance",
+    "valueType" : "number",
+    "defaultValue" : 42195,
+    "configTitle" : "lRacedistanceTitle",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : "lRacedistanceError",
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pRacetime",
+    "valueType" : "string",
+    "defaultValue" : "03:59:48",
+    "configTitle" : "lRacetimeTitle",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "prolavPacmaxsecs",
+    "valueType" : "number",
+    "defaultValue" : 30,
+    "configTitle" : "lrolavPacmaxsecs",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : "lrolavPacmaxsecsError",
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "prolavPowmaxsecs",
+    "valueType" : "number",
+    "defaultValue" : 30,
+    "configTitle" : "lrolavPowmaxsecs",
+    "configPrompt" : null,
+    "configType" : "numeric",
+    "configError" : "lrolavPowmaxsecsError",
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pShowRedClock",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "lShowRedClock",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pMilClockAltern",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "lMilClockAltern",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lShowMilClock",
+      "value" : 0
+    }, {
+      "display" : "lShowAMPM",
+      "value" : 1
+    }, {
+      "display" : "lShowlaps",
+      "value" : 2
+    }, {
+      "display" : "lShowmetric",
+      "value" : 3
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pLabelfontbig",
+    "valueType" : "boolean",
+    "defaultValue" : true,
+    "configTitle" : "lLabelfontbig",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pUpperLeftMetric",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "lUpperLeftMetric",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lTimeMenu",
+      "value" : 990
+    }, {
+      "display" : "lTimerTimer",
+      "value" : 0
+    }, {
+      "display" : "lTimerLap",
+      "value" : 1
+    }, {
+      "display" : "lTimerLastLap",
+      "value" : 2
+    }, {
+      "display" : "lTimerAvgLap",
+      "value" : 3
+    }, {
+      "display" : "lElapsed",
+      "value" : 116
+    }, {
+      "display" : "lDistanceMenu",
+      "value" : 991
+    }, {
+      "display" : "lDistDistance",
+      "value" : 4
+    }, {
+      "display" : "lDistLap",
+      "value" : 5
+    }, {
+      "display" : "lDistLastLap",
+      "value" : 6
+    }, {
+      "display" : "lAvgLapD",
+      "value" : 7
+    }, {
+      "display" : "lPaceMenu",
+      "value" : 992
+    }, {
+      "display" : "lCurrentPace",
+      "value" : 8
+    }, {
+      "display" : "lPaceper100m",
+      "value" : 55
+    }, {
+      "display" : "lLLPaceper100m",
+      "value" : 88
+    }, {
+      "display" : "lPaceper3km",
+      "value" : 16
+    }, {
+      "display" : "lPaceper5km",
+      "value" : 9
+    }, {
+      "display" : "lPaceper300km",
+      "value" : 17
+    }, {
+      "display" : "lLapPace",
+      "value" : 10
+    }, {
+      "display" : "lLastLapPace",
+      "value" : 11
+    }, {
+      "display" : "lAvgPace",
+      "value" : 12
+    }, {
+      "display" : "ldistanceToNextPoint",
+      "value" : 81
+    }, {
+      "display" : "ldistanceToDestination",
+      "value" : 82
+    }, {
+      "display" : "lSpeedMenu",
+      "value" : 994
+    }, {
+      "display" : "lCurrentSpeed",
+      "value" : 40
+    }, {
+      "display" : "lAverage3secSpeed",
+      "value" : 62
+    }, {
+      "display" : "lAverage5secSpeed",
+      "value" : 41
+    }, {
+      "display" : "lAverage30secSpeed",
+      "value" : 63
+    }, {
+      "display" : "lLapSpeed",
+      "value" : 42
+    }, {
+      "display" : "lLLSpeed",
+      "value" : 43
+    }, {
+      "display" : "lAverageSpeed",
+      "value" : 44
+    }, {
+      "display" : "lCadenceMenu",
+      "value" : 999
+    }, {
+      "display" : "lCadence",
+      "value" : 50
+    }, {
+      "display" : "lRCadence",
+      "value" : 61
+    }, {
+      "display" : "lLapCadence",
+      "value" : 90
+    }, {
+      "display" : "lLLCadence",
+      "value" : 91
+    }, {
+      "display" : "lAveraCadence",
+      "value" : 92
+    }, {
+      "display" : "lgroundContactBalance",
+      "value" : 109
+    }, {
+      "display" : "lgroundContactTime",
+      "value" : 110
+    }, {
+      "display" : "lstanceTime",
+      "value" : 111
+    }, {
+      "display" : "lstepLength",
+      "value" : 113
+    }, {
+      "display" : "lverticalOscillation",
+      "value" : 114
+    }, {
+      "display" : "lverticalRatio",
+      "value" : 115
+    }, {
+      "display" : "lETAMenu",
+      "value" : 993
+    }, {
+      "display" : "lETArequiredpace",
+      "value" : 13
+    }, {
+      "display" : "lETA",
+      "value" : 14
+    }, {
+      "display" : "lETAdeviation",
+      "value" : 15
+    }, {
+      "display" : "lHRMenu",
+      "value" : 995
+    }, {
+      "display" : "lHeartrate",
+      "value" : 45
+    }, {
+      "display" : "lHeartrateZone",
+      "value" : 46
+    }, {
+      "display" : "lHR3sec",
+      "value" : 130
+    }, {
+      "display" : "lLapHeartrate",
+      "value" : 47
+    }, {
+      "display" : "lLLHeartrate",
+      "value" : 48
+    }, {
+      "display" : "lAveraHeartrate",
+      "value" : 49
+    }, {
+      "display" : "lLastLapMaxHR",
+      "value" : 132
+    }, {
+      "display" : "lLastLapMinHR",
+      "value" : 133
+    }, {
+      "display" : "lpercMaxHR",
+      "value" : 83
+    }, {
+      "display" : "lLpercMaxHR",
+      "value" : 84
+    }, {
+      "display" : "lLLpercMaxHR",
+      "value" : 85
+    }, {
+      "display" : "lApercMaxHR",
+      "value" : 86
+    }, {
+      "display" : "lSPowerMenu",
+      "value" : 996
+    }, {
+      "display" : "lCalcPwrTempcorrect",
+      "value" : 106
+    }, {
+      "display" : "lSPower",
+      "value" : 20
+    }, {
+      "display" : "lNPower",
+      "value" : 57
+    }, {
+      "display" : "lSPowerzone",
+      "value" : 38
+    }, {
+      "display" : "lAsecPower",
+      "value" : 21
+    }, {
+      "display" : "l3secPowerzone",
+      "value" : 99
+    }, {
+      "display" : "lPowper5sec",
+      "value" : 70
+    }, {
+      "display" : "l5secPowerzone",
+      "value" : 100
+    }, {
+      "display" : "lPowper10sec",
+      "value" : 39
+    }, {
+      "display" : "l10secPowerzone",
+      "value" : 101
+    }, {
+      "display" : "lPowper300km",
+      "value" : 37
+    }, {
+      "display" : "lLPower",
+      "value" : 22
+    }, {
+      "display" : "lLapPowerzone",
+      "value" : 102
+    }, {
+      "display" : "lLLPower",
+      "value" : 23
+    }, {
+      "display" : "lLLapPowerzone",
+      "value" : 103
+    }, {
+      "display" : "lAPower",
+      "value" : 24
+    }, {
+      "display" : "lAverPowerzone",
+      "value" : 104
+    }, {
+      "display" : "lMaxPwr",
+      "value" : 80
+    }, {
+      "display" : "lLastLapMaxPwr",
+      "value" : 134
+    }, {
+      "display" : "lLastLapMinPwr",
+      "value" : 135
+    }, {
+      "display" : "lpercFTP",
+      "value" : 71
+    }, {
+      "display" : "lLpercFTP",
+      "value" : 73
+    }, {
+      "display" : "lLLpercFTP",
+      "value" : 74
+    }, {
+      "display" : "lApercFTP",
+      "value" : 75
+    }, {
+      "display" : "lpercFTP3s",
+      "value" : 72
+    }, {
+      "display" : "lpercFTP5s",
+      "value" : 76
+    }, {
+      "display" : "lpercFTP10s",
+      "value" : 77
+    }, {
+      "display" : "lpercFTPsec",
+      "value" : 78
+    }, {
+      "display" : "lWorkoutMenu",
+      "value" : 1000
+    }, {
+      "display" : "lPtargetcorrect",
+      "value" : 107
+    }, {
+      "display" : "lLtarget",
+      "value" : 117
+    }, {
+      "display" : "lHtarget",
+      "value" : 118
+    }, {
+      "display" : "lLperctarget",
+      "value" : 119
+    }, {
+      "display" : "lHperctarget",
+      "value" : 120
+    }, {
+      "display" : "lStepnumber",
+      "value" : 121
+    }, {
+      "display" : "lReamingTimeOfStep",
+      "value" : 122
+    }, {
+      "display" : "lPIMenu",
+      "value" : 997
+    }, {
+      "display" : "lCEIndex",
+      "value" : 31
+    }, {
+      "display" : "lLEIndex",
+      "value" : 25
+    }, {
+      "display" : "lLLEIndex",
+      "value" : 26
+    }, {
+      "display" : "lAEIndex",
+      "value" : 27
+    }, {
+      "display" : "lCEFactor",
+      "value" : 32
+    }, {
+      "display" : "lLEFactor",
+      "value" : 28
+    }, {
+      "display" : "lLLEFactor",
+      "value" : 29
+    }, {
+      "display" : "lAEFactor",
+      "value" : 30
+    }, {
+      "display" : "lCurRE",
+      "value" : 93
+    }, {
+      "display" : "l3secRE",
+      "value" : 94
+    }, {
+      "display" : "l5secRE",
+      "value" : 95
+    }, {
+      "display" : "lLapE",
+      "value" : 96
+    }, {
+      "display" : "lAverRE",
+      "value" : 98
+    }, {
+      "display" : "lCP2HRratio",
+      "value" : 36
+    }, {
+      "display" : "lLP2HRratio",
+      "value" : 33
+    }, {
+      "display" : "lLLP2HRratio",
+      "value" : 34
+    }, {
+      "display" : "lAP2HRratio",
+      "value" : 35
+    }, {
+      "display" : "lTEffect",
+      "value" : 54
+    }, {
+      "display" : "lkCalories",
+      "value" : 87
+    }, {
+      "display" : "lIntensityFactor",
+      "value" : 58
+    }, {
+      "display" : "lTSS",
+      "value" : 59
+    }, {
+      "display" : "lRSS",
+      "value" : 60
+    }, {
+      "display" : "lAltitudeMenu",
+      "value" : 998
+    }, {
+      "display" : "lAltitude",
+      "value" : 51
+    }, {
+      "display" : "lElevationGain",
+      "value" : 52
+    }, {
+      "display" : "lElevationLoss",
+      "value" : 53
+    }, {
+      "display" : "lVertpace",
+      "value" : 67
+    }, {
+      "display" : "lVAM_min",
+      "value" : 124
+    }, {
+      "display" : "lVAM_hour",
+      "value" : 108
+    }, {
+      "display" : "lTotalAscentinmpermin",
+      "value" : 125
+    }, {
+      "display" : "lTotalAscentinmperhour",
+      "value" : 126
+    }, {
+      "display" : "lVertgrade",
+      "value" : 131
+    }, {
+      "display" : "lTemp",
+      "value" : 89
+    }, {
+      "display" : "lTempeTemp",
+      "value" : 105
+    }, {
+      "display" : "lMiscellaneousMenu",
+      "value" : 989
+    }, {
+      "display" : "lBatteryPerc",
+      "value" : 123
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pUpperRightMetric",
+    "valueType" : "number",
+    "defaultValue" : 4,
+    "configTitle" : "lUpperRightMetric",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lTimeMenu",
+      "value" : 990
+    }, {
+      "display" : "lTimerTimer",
+      "value" : 0
+    }, {
+      "display" : "lTimerLap",
+      "value" : 1
+    }, {
+      "display" : "lTimerLastLap",
+      "value" : 2
+    }, {
+      "display" : "lTimerAvgLap",
+      "value" : 3
+    }, {
+      "display" : "lElapsed",
+      "value" : 116
+    }, {
+      "display" : "lDistanceMenu",
+      "value" : 991
+    }, {
+      "display" : "lDistDistance",
+      "value" : 4
+    }, {
+      "display" : "lDistLap",
+      "value" : 5
+    }, {
+      "display" : "lDistLastLap",
+      "value" : 6
+    }, {
+      "display" : "lAvgLapD",
+      "value" : 7
+    }, {
+      "display" : "lPaceMenu",
+      "value" : 992
+    }, {
+      "display" : "lCurrentPace",
+      "value" : 8
+    }, {
+      "display" : "lPaceper100m",
+      "value" : 55
+    }, {
+      "display" : "lLLPaceper100m",
+      "value" : 88
+    }, {
+      "display" : "lPaceper3km",
+      "value" : 16
+    }, {
+      "display" : "lPaceper5km",
+      "value" : 9
+    }, {
+      "display" : "lPaceper300km",
+      "value" : 17
+    }, {
+      "display" : "lLapPace",
+      "value" : 10
+    }, {
+      "display" : "lLastLapPace",
+      "value" : 11
+    }, {
+      "display" : "lAvgPace",
+      "value" : 12
+    }, {
+      "display" : "ldistanceToNextPoint",
+      "value" : 81
+    }, {
+      "display" : "ldistanceToDestination",
+      "value" : 82
+    }, {
+      "display" : "lSpeedMenu",
+      "value" : 994
+    }, {
+      "display" : "lCurrentSpeed",
+      "value" : 40
+    }, {
+      "display" : "lAverage3secSpeed",
+      "value" : 62
+    }, {
+      "display" : "lAverage5secSpeed",
+      "value" : 41
+    }, {
+      "display" : "lAverage30secSpeed",
+      "value" : 63
+    }, {
+      "display" : "lLapSpeed",
+      "value" : 42
+    }, {
+      "display" : "lLLSpeed",
+      "value" : 43
+    }, {
+      "display" : "lAverageSpeed",
+      "value" : 44
+    }, {
+      "display" : "lCadenceMenu",
+      "value" : 999
+    }, {
+      "display" : "lCadence",
+      "value" : 50
+    }, {
+      "display" : "lRCadence",
+      "value" : 61
+    }, {
+      "display" : "lLapCadence",
+      "value" : 90
+    }, {
+      "display" : "lLLCadence",
+      "value" : 91
+    }, {
+      "display" : "lAveraCadence",
+      "value" : 92
+    }, {
+      "display" : "lgroundContactBalance",
+      "value" : 109
+    }, {
+      "display" : "lgroundContactTime",
+      "value" : 110
+    }, {
+      "display" : "lstanceTime",
+      "value" : 111
+    }, {
+      "display" : "lstepLength",
+      "value" : 113
+    }, {
+      "display" : "lverticalOscillation",
+      "value" : 114
+    }, {
+      "display" : "lverticalRatio",
+      "value" : 115
+    }, {
+      "display" : "lETAMenu",
+      "value" : 993
+    }, {
+      "display" : "lETArequiredpace",
+      "value" : 13
+    }, {
+      "display" : "lETA",
+      "value" : 14
+    }, {
+      "display" : "lETAdeviation",
+      "value" : 15
+    }, {
+      "display" : "lHRMenu",
+      "value" : 995
+    }, {
+      "display" : "lHeartrate",
+      "value" : 45
+    }, {
+      "display" : "lHeartrateZone",
+      "value" : 46
+    }, {
+      "display" : "lHR3sec",
+      "value" : 130
+    }, {
+      "display" : "lLapHeartrate",
+      "value" : 47
+    }, {
+      "display" : "lLLHeartrate",
+      "value" : 48
+    }, {
+      "display" : "lAveraHeartrate",
+      "value" : 49
+    }, {
+      "display" : "lLastLapMaxHR",
+      "value" : 132
+    }, {
+      "display" : "lLastLapMinHR",
+      "value" : 133
+    }, {
+      "display" : "lpercMaxHR",
+      "value" : 83
+    }, {
+      "display" : "lLpercMaxHR",
+      "value" : 84
+    }, {
+      "display" : "lLLpercMaxHR",
+      "value" : 85
+    }, {
+      "display" : "lApercMaxHR",
+      "value" : 86
+    }, {
+      "display" : "lSPowerMenu",
+      "value" : 996
+    }, {
+      "display" : "lCalcPwrTempcorrect",
+      "value" : 106
+    }, {
+      "display" : "lSPower",
+      "value" : 20
+    }, {
+      "display" : "lNPower",
+      "value" : 57
+    }, {
+      "display" : "lSPowerzone",
+      "value" : 38
+    }, {
+      "display" : "lAsecPower",
+      "value" : 21
+    }, {
+      "display" : "l3secPowerzone",
+      "value" : 99
+    }, {
+      "display" : "lPowper5sec",
+      "value" : 70
+    }, {
+      "display" : "l5secPowerzone",
+      "value" : 100
+    }, {
+      "display" : "lPowper10sec",
+      "value" : 39
+    }, {
+      "display" : "l10secPowerzone",
+      "value" : 101
+    }, {
+      "display" : "lPowper300km",
+      "value" : 37
+    }, {
+      "display" : "lLPower",
+      "value" : 22
+    }, {
+      "display" : "lLapPowerzone",
+      "value" : 102
+    }, {
+      "display" : "lLLPower",
+      "value" : 23
+    }, {
+      "display" : "lLLapPowerzone",
+      "value" : 103
+    }, {
+      "display" : "lAPower",
+      "value" : 24
+    }, {
+      "display" : "lAverPowerzone",
+      "value" : 104
+    }, {
+      "display" : "lMaxPwr",
+      "value" : 80
+    }, {
+      "display" : "lLastLapMaxPwr",
+      "value" : 134
+    }, {
+      "display" : "lLastLapMinPwr",
+      "value" : 135
+    }, {
+      "display" : "lpercFTP",
+      "value" : 71
+    }, {
+      "display" : "lLpercFTP",
+      "value" : 73
+    }, {
+      "display" : "lLLpercFTP",
+      "value" : 74
+    }, {
+      "display" : "lApercFTP",
+      "value" : 75
+    }, {
+      "display" : "lpercFTP3s",
+      "value" : 72
+    }, {
+      "display" : "lpercFTP5s",
+      "value" : 76
+    }, {
+      "display" : "lpercFTP10s",
+      "value" : 77
+    }, {
+      "display" : "lpercFTPsec",
+      "value" : 78
+    }, {
+      "display" : "lWorkoutMenu",
+      "value" : 1000
+    }, {
+      "display" : "lPtargetcorrect",
+      "value" : 107
+    }, {
+      "display" : "lLtarget",
+      "value" : 117
+    }, {
+      "display" : "lHtarget",
+      "value" : 118
+    }, {
+      "display" : "lLperctarget",
+      "value" : 119
+    }, {
+      "display" : "lHperctarget",
+      "value" : 120
+    }, {
+      "display" : "lStepnumber",
+      "value" : 121
+    }, {
+      "display" : "lReamingTimeOfStep",
+      "value" : 122
+    }, {
+      "display" : "lPIMenu",
+      "value" : 997
+    }, {
+      "display" : "lCEIndex",
+      "value" : 31
+    }, {
+      "display" : "lLEIndex",
+      "value" : 25
+    }, {
+      "display" : "lLLEIndex",
+      "value" : 26
+    }, {
+      "display" : "lAEIndex",
+      "value" : 27
+    }, {
+      "display" : "lCEFactor",
+      "value" : 32
+    }, {
+      "display" : "lLEFactor",
+      "value" : 28
+    }, {
+      "display" : "lLLEFactor",
+      "value" : 29
+    }, {
+      "display" : "lAEFactor",
+      "value" : 30
+    }, {
+      "display" : "lCurRE",
+      "value" : 93
+    }, {
+      "display" : "l3secRE",
+      "value" : 94
+    }, {
+      "display" : "l5secRE",
+      "value" : 95
+    }, {
+      "display" : "lLapE",
+      "value" : 96
+    }, {
+      "display" : "lAverRE",
+      "value" : 98
+    }, {
+      "display" : "lCP2HRratio",
+      "value" : 36
+    }, {
+      "display" : "lLP2HRratio",
+      "value" : 33
+    }, {
+      "display" : "lLLP2HRratio",
+      "value" : 34
+    }, {
+      "display" : "lAP2HRratio",
+      "value" : 35
+    }, {
+      "display" : "lTEffect",
+      "value" : 54
+    }, {
+      "display" : "lkCalories",
+      "value" : 87
+    }, {
+      "display" : "lIntensityFactor",
+      "value" : 58
+    }, {
+      "display" : "lTSS",
+      "value" : 59
+    }, {
+      "display" : "lRSS",
+      "value" : 60
+    }, {
+      "display" : "lAltitudeMenu",
+      "value" : 998
+    }, {
+      "display" : "lAltitude",
+      "value" : 51
+    }, {
+      "display" : "lElevationGain",
+      "value" : 52
+    }, {
+      "display" : "lElevationLoss",
+      "value" : 53
+    }, {
+      "display" : "lVertpace",
+      "value" : 67
+    }, {
+      "display" : "lVAM_min",
+      "value" : 124
+    }, {
+      "display" : "lVAM_hour",
+      "value" : 108
+    }, {
+      "display" : "lTotalAscentinmpermin",
+      "value" : 125
+    }, {
+      "display" : "lTotalAscentinmperhour",
+      "value" : 126
+    }, {
+      "display" : "lVertgrade",
+      "value" : 131
+    }, {
+      "display" : "lTemp",
+      "value" : 89
+    }, {
+      "display" : "lTempeTemp",
+      "value" : 105
+    }, {
+      "display" : "lMiscellaneousMenu",
+      "value" : 989
+    }, {
+      "display" : "lBatteryPerc",
+      "value" : 123
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pMiddleLeftMetric",
+    "valueType" : "number",
+    "defaultValue" : 45,
+    "configTitle" : "lMiddleLeftMetric",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lDistanceMenu",
+      "value" : 991
+    }, {
+      "display" : "lDistDistance",
+      "value" : 4
+    }, {
+      "display" : "lDistLap",
+      "value" : 5
+    }, {
+      "display" : "lDistLastLap",
+      "value" : 6
+    }, {
+      "display" : "lAvgLapD",
+      "value" : 7
+    }, {
+      "display" : "ldistanceToNextPoint",
+      "value" : 81
+    }, {
+      "display" : "ldistanceToDestination",
+      "value" : 82
+    }, {
+      "display" : "lPaceMenu",
+      "value" : 992
+    }, {
+      "display" : "lCurrentPace",
+      "value" : 8
+    }, {
+      "display" : "lPaceper100m",
+      "value" : 55
+    }, {
+      "display" : "lLLPaceper100m",
+      "value" : 88
+    }, {
+      "display" : "lPaceper3km",
+      "value" : 16
+    }, {
+      "display" : "lPaceper5km",
+      "value" : 9
+    }, {
+      "display" : "lPaceper300km",
+      "value" : 17
+    }, {
+      "display" : "lLapPace",
+      "value" : 10
+    }, {
+      "display" : "lLastLapPace",
+      "value" : 11
+    }, {
+      "display" : "lAvgPace",
+      "value" : 12
+    }, {
+      "display" : "lSpeedMenu",
+      "value" : 994
+    }, {
+      "display" : "lCurrentSpeed",
+      "value" : 40
+    }, {
+      "display" : "lAverage3secSpeed",
+      "value" : 62
+    }, {
+      "display" : "lAverage5secSpeed",
+      "value" : 41
+    }, {
+      "display" : "lAverage30secSpeed",
+      "value" : 63
+    }, {
+      "display" : "lLapSpeed",
+      "value" : 42
+    }, {
+      "display" : "lLLSpeed",
+      "value" : 43
+    }, {
+      "display" : "lAverageSpeed",
+      "value" : 44
+    }, {
+      "display" : "lCadenceMenu",
+      "value" : 999
+    }, {
+      "display" : "lCadence",
+      "value" : 50
+    }, {
+      "display" : "lRCadence",
+      "value" : 61
+    }, {
+      "display" : "lLapCadence",
+      "value" : 90
+    }, {
+      "display" : "lLLCadence",
+      "value" : 91
+    }, {
+      "display" : "lAveraCadence",
+      "value" : 92
+    }, {
+      "display" : "lgroundContactBalance",
+      "value" : 109
+    }, {
+      "display" : "lgroundContactTime",
+      "value" : 110
+    }, {
+      "display" : "lstanceTime",
+      "value" : 111
+    }, {
+      "display" : "lstepLength",
+      "value" : 113
+    }, {
+      "display" : "lverticalOscillation",
+      "value" : 114
+    }, {
+      "display" : "lverticalRatio",
+      "value" : 115
+    }, {
+      "display" : "lETAMenu",
+      "value" : 993
+    }, {
+      "display" : "lETArequiredpace",
+      "value" : 13
+    }, {
+      "display" : "lHRMenu",
+      "value" : 995
+    }, {
+      "display" : "lHeartrate",
+      "value" : 45
+    }, {
+      "display" : "lHeartrateZone",
+      "value" : 46
+    }, {
+      "display" : "lHR3sec",
+      "value" : 130
+    }, {
+      "display" : "lLapHeartrate",
+      "value" : 47
+    }, {
+      "display" : "lLLHeartrate",
+      "value" : 48
+    }, {
+      "display" : "lAveraHeartrate",
+      "value" : 49
+    }, {
+      "display" : "lLastLapMaxHR",
+      "value" : 132
+    }, {
+      "display" : "lLastLapMinHR",
+      "value" : 133
+    }, {
+      "display" : "lpercMaxHR",
+      "value" : 83
+    }, {
+      "display" : "lLpercMaxHR",
+      "value" : 84
+    }, {
+      "display" : "lLLpercMaxHR",
+      "value" : 85
+    }, {
+      "display" : "lApercMaxHR",
+      "value" : 86
+    }, {
+      "display" : "lSPowerMenu",
+      "value" : 996
+    }, {
+      "display" : "lCalcPwrTempcorrect",
+      "value" : 106
+    }, {
+      "display" : "lSPower",
+      "value" : 20
+    }, {
+      "display" : "lNPower",
+      "value" : 57
+    }, {
+      "display" : "lSPowerzone",
+      "value" : 38
+    }, {
+      "display" : "lAsecPower",
+      "value" : 21
+    }, {
+      "display" : "l3secPowerzone",
+      "value" : 99
+    }, {
+      "display" : "lPowper5sec",
+      "value" : 70
+    }, {
+      "display" : "l5secPowerzone",
+      "value" : 100
+    }, {
+      "display" : "lPowper10sec",
+      "value" : 39
+    }, {
+      "display" : "l10secPowerzone",
+      "value" : 101
+    }, {
+      "display" : "lPowper300km",
+      "value" : 37
+    }, {
+      "display" : "lLPower",
+      "value" : 22
+    }, {
+      "display" : "lLapPowerzone",
+      "value" : 102
+    }, {
+      "display" : "lLLPower",
+      "value" : 23
+    }, {
+      "display" : "lLLapPowerzone",
+      "value" : 103
+    }, {
+      "display" : "lAPower",
+      "value" : 24
+    }, {
+      "display" : "lAverPowerzone",
+      "value" : 104
+    }, {
+      "display" : "lMaxPwr",
+      "value" : 80
+    }, {
+      "display" : "lLastLapMaxPwr",
+      "value" : 134
+    }, {
+      "display" : "lLastLapMinPwr",
+      "value" : 135
+    }, {
+      "display" : "lpercFTP",
+      "value" : 71
+    }, {
+      "display" : "lLpercFTP",
+      "value" : 73
+    }, {
+      "display" : "lLLpercFTP",
+      "value" : 74
+    }, {
+      "display" : "lApercFTP",
+      "value" : 75
+    }, {
+      "display" : "lpercFTP3s",
+      "value" : 72
+    }, {
+      "display" : "lpercFTP5s",
+      "value" : 76
+    }, {
+      "display" : "lpercFTP10s",
+      "value" : 77
+    }, {
+      "display" : "lpercFTPsec",
+      "value" : 78
+    }, {
+      "display" : "lWorkoutMenu",
+      "value" : 1000
+    }, {
+      "display" : "lPtargetcorrect",
+      "value" : 107
+    }, {
+      "display" : "lLtarget",
+      "value" : 117
+    }, {
+      "display" : "lHtarget",
+      "value" : 118
+    }, {
+      "display" : "lLperctarget",
+      "value" : 119
+    }, {
+      "display" : "lHperctarget",
+      "value" : 120
+    }, {
+      "display" : "lStepnumber",
+      "value" : 121
+    }, {
+      "display" : "lReamingTimeOfStep",
+      "value" : 122
+    }, {
+      "display" : "lPIMenu",
+      "value" : 997
+    }, {
+      "display" : "lCEIndex",
+      "value" : 31
+    }, {
+      "display" : "lLEIndex",
+      "value" : 25
+    }, {
+      "display" : "lLLEIndex",
+      "value" : 26
+    }, {
+      "display" : "lAEIndex",
+      "value" : 27
+    }, {
+      "display" : "lCEFactor",
+      "value" : 32
+    }, {
+      "display" : "lLEFactor",
+      "value" : 28
+    }, {
+      "display" : "lLLEFactor",
+      "value" : 29
+    }, {
+      "display" : "lAEFactor",
+      "value" : 30
+    }, {
+      "display" : "lCurRE",
+      "value" : 93
+    }, {
+      "display" : "l3secRE",
+      "value" : 94
+    }, {
+      "display" : "l5secRE",
+      "value" : 95
+    }, {
+      "display" : "lLapE",
+      "value" : 96
+    }, {
+      "display" : "lAverRE",
+      "value" : 98
+    }, {
+      "display" : "lCP2HRratio",
+      "value" : 36
+    }, {
+      "display" : "lLP2HRratio",
+      "value" : 33
+    }, {
+      "display" : "lLLP2HRratio",
+      "value" : 34
+    }, {
+      "display" : "lAP2HRratio",
+      "value" : 35
+    }, {
+      "display" : "lTEffect",
+      "value" : 54
+    }, {
+      "display" : "lkCalories",
+      "value" : 87
+    }, {
+      "display" : "lIntensityFactor",
+      "value" : 58
+    }, {
+      "display" : "lTSS",
+      "value" : 59
+    }, {
+      "display" : "lRSS",
+      "value" : 60
+    }, {
+      "display" : "lAltitudeMenu",
+      "value" : 998
+    }, {
+      "display" : "lAltitude",
+      "value" : 51
+    }, {
+      "display" : "lElevationGain",
+      "value" : 52
+    }, {
+      "display" : "lElevationLoss",
+      "value" : 53
+    }, {
+      "display" : "lVertpace",
+      "value" : 67
+    }, {
+      "display" : "lVAM_min",
+      "value" : 124
+    }, {
+      "display" : "lVAM_hour",
+      "value" : 108
+    }, {
+      "display" : "lTotalAscentinmpermin",
+      "value" : 125
+    }, {
+      "display" : "lTotalAscentinmperhour",
+      "value" : 126
+    }, {
+      "display" : "lVertgrade",
+      "value" : 131
+    }, {
+      "display" : "lTemp",
+      "value" : 89
+    }, {
+      "display" : "lTempeTemp",
+      "value" : 105
+    }, {
+      "display" : "lMiscellaneousMenu",
+      "value" : 989
+    }, {
+      "display" : "lBatteryPerc",
+      "value" : 123
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pMiddleMiddleMetric",
+    "valueType" : "number",
+    "defaultValue" : 8,
+    "configTitle" : "lMiddleMiddleMetric",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lDistanceMenu",
+      "value" : 991
+    }, {
+      "display" : "lDistDistance",
+      "value" : 4
+    }, {
+      "display" : "lDistLap",
+      "value" : 5
+    }, {
+      "display" : "lDistLastLap",
+      "value" : 6
+    }, {
+      "display" : "lAvgLapD",
+      "value" : 7
+    }, {
+      "display" : "ldistanceToNextPoint",
+      "value" : 81
+    }, {
+      "display" : "ldistanceToDestination",
+      "value" : 82
+    }, {
+      "display" : "lPaceMenu",
+      "value" : 992
+    }, {
+      "display" : "lCurrentPace",
+      "value" : 8
+    }, {
+      "display" : "lPaceper100m",
+      "value" : 55
+    }, {
+      "display" : "lLLPaceper100m",
+      "value" : 88
+    }, {
+      "display" : "lPaceper3km",
+      "value" : 16
+    }, {
+      "display" : "lPaceper5km",
+      "value" : 9
+    }, {
+      "display" : "lPaceper300km",
+      "value" : 17
+    }, {
+      "display" : "lLapPace",
+      "value" : 10
+    }, {
+      "display" : "lLastLapPace",
+      "value" : 11
+    }, {
+      "display" : "lAvgPace",
+      "value" : 12
+    }, {
+      "display" : "lSpeedMenu",
+      "value" : 994
+    }, {
+      "display" : "lCurrentSpeed",
+      "value" : 40
+    }, {
+      "display" : "lAverage3secSpeed",
+      "value" : 62
+    }, {
+      "display" : "lAverage5secSpeed",
+      "value" : 41
+    }, {
+      "display" : "lAverage30secSpeed",
+      "value" : 63
+    }, {
+      "display" : "lLapSpeed",
+      "value" : 42
+    }, {
+      "display" : "lLLSpeed",
+      "value" : 43
+    }, {
+      "display" : "lAverageSpeed",
+      "value" : 44
+    }, {
+      "display" : "lCadenceMenu",
+      "value" : 999
+    }, {
+      "display" : "lCadence",
+      "value" : 50
+    }, {
+      "display" : "lRCadence",
+      "value" : 61
+    }, {
+      "display" : "lLapCadence",
+      "value" : 90
+    }, {
+      "display" : "lLLCadence",
+      "value" : 91
+    }, {
+      "display" : "lAveraCadence",
+      "value" : 92
+    }, {
+      "display" : "lgroundContactBalance",
+      "value" : 109
+    }, {
+      "display" : "lgroundContactTime",
+      "value" : 110
+    }, {
+      "display" : "lstanceTime",
+      "value" : 111
+    }, {
+      "display" : "lstepLength",
+      "value" : 113
+    }, {
+      "display" : "lverticalOscillation",
+      "value" : 114
+    }, {
+      "display" : "lverticalRatio",
+      "value" : 115
+    }, {
+      "display" : "lETAMenu",
+      "value" : 993
+    }, {
+      "display" : "lETArequiredpace",
+      "value" : 13
+    }, {
+      "display" : "lHRMenu",
+      "value" : 995
+    }, {
+      "display" : "lHeartrate",
+      "value" : 45
+    }, {
+      "display" : "lHeartrateZone",
+      "value" : 46
+    }, {
+      "display" : "lHR3sec",
+      "value" : 130
+    }, {
+      "display" : "lLapHeartrate",
+      "value" : 47
+    }, {
+      "display" : "lLLHeartrate",
+      "value" : 48
+    }, {
+      "display" : "lAveraHeartrate",
+      "value" : 49
+    }, {
+      "display" : "lLastLapMaxHR",
+      "value" : 132
+    }, {
+      "display" : "lLastLapMinHR",
+      "value" : 133
+    }, {
+      "display" : "lpercMaxHR",
+      "value" : 83
+    }, {
+      "display" : "lLpercMaxHR",
+      "value" : 84
+    }, {
+      "display" : "lLLpercMaxHR",
+      "value" : 85
+    }, {
+      "display" : "lApercMaxHR",
+      "value" : 86
+    }, {
+      "display" : "lSPowerMenu",
+      "value" : 996
+    }, {
+      "display" : "lCalcPwrTempcorrect",
+      "value" : 106
+    }, {
+      "display" : "lSPower",
+      "value" : 20
+    }, {
+      "display" : "lNPower",
+      "value" : 57
+    }, {
+      "display" : "lSPowerzone",
+      "value" : 38
+    }, {
+      "display" : "lAsecPower",
+      "value" : 21
+    }, {
+      "display" : "l3secPowerzone",
+      "value" : 99
+    }, {
+      "display" : "lPowper5sec",
+      "value" : 70
+    }, {
+      "display" : "l5secPowerzone",
+      "value" : 100
+    }, {
+      "display" : "lPowper10sec",
+      "value" : 39
+    }, {
+      "display" : "l10secPowerzone",
+      "value" : 101
+    }, {
+      "display" : "lPowper300km",
+      "value" : 37
+    }, {
+      "display" : "lLPower",
+      "value" : 22
+    }, {
+      "display" : "lLapPowerzone",
+      "value" : 102
+    }, {
+      "display" : "lLLPower",
+      "value" : 23
+    }, {
+      "display" : "lLLapPowerzone",
+      "value" : 103
+    }, {
+      "display" : "lAPower",
+      "value" : 24
+    }, {
+      "display" : "lAverPowerzone",
+      "value" : 104
+    }, {
+      "display" : "lMaxPwr",
+      "value" : 80
+    }, {
+      "display" : "lLastLapMaxPwr",
+      "value" : 134
+    }, {
+      "display" : "lLastLapMinPwr",
+      "value" : 135
+    }, {
+      "display" : "lpercFTP",
+      "value" : 71
+    }, {
+      "display" : "lLpercFTP",
+      "value" : 73
+    }, {
+      "display" : "lLLpercFTP",
+      "value" : 74
+    }, {
+      "display" : "lApercFTP",
+      "value" : 75
+    }, {
+      "display" : "lpercFTP3s",
+      "value" : 72
+    }, {
+      "display" : "lpercFTP5s",
+      "value" : 76
+    }, {
+      "display" : "lpercFTP10s",
+      "value" : 77
+    }, {
+      "display" : "lpercFTPsec",
+      "value" : 78
+    }, {
+      "display" : "lWorkoutMenu",
+      "value" : 1000
+    }, {
+      "display" : "lPtargetcorrect",
+      "value" : 107
+    }, {
+      "display" : "lLtarget",
+      "value" : 117
+    }, {
+      "display" : "lHtarget",
+      "value" : 118
+    }, {
+      "display" : "lLperctarget",
+      "value" : 119
+    }, {
+      "display" : "lHperctarget",
+      "value" : 120
+    }, {
+      "display" : "lStepnumber",
+      "value" : 121
+    }, {
+      "display" : "lReamingTimeOfStep",
+      "value" : 122
+    }, {
+      "display" : "lPIMenu",
+      "value" : 997
+    }, {
+      "display" : "lCEIndex",
+      "value" : 31
+    }, {
+      "display" : "lLEIndex",
+      "value" : 25
+    }, {
+      "display" : "lLLEIndex",
+      "value" : 26
+    }, {
+      "display" : "lAEIndex",
+      "value" : 27
+    }, {
+      "display" : "lCEFactor",
+      "value" : 32
+    }, {
+      "display" : "lLEFactor",
+      "value" : 28
+    }, {
+      "display" : "lLLEFactor",
+      "value" : 29
+    }, {
+      "display" : "lAEFactor",
+      "value" : 30
+    }, {
+      "display" : "lCurRE",
+      "value" : 93
+    }, {
+      "display" : "l3secRE",
+      "value" : 94
+    }, {
+      "display" : "l5secRE",
+      "value" : 95
+    }, {
+      "display" : "lLapE",
+      "value" : 96
+    }, {
+      "display" : "lAverRE",
+      "value" : 98
+    }, {
+      "display" : "lCP2HRratio",
+      "value" : 36
+    }, {
+      "display" : "lLP2HRratio",
+      "value" : 33
+    }, {
+      "display" : "lLLP2HRratio",
+      "value" : 34
+    }, {
+      "display" : "lAP2HRratio",
+      "value" : 35
+    }, {
+      "display" : "lTEffect",
+      "value" : 54
+    }, {
+      "display" : "lkCalories",
+      "value" : 87
+    }, {
+      "display" : "lIntensityFactor",
+      "value" : 58
+    }, {
+      "display" : "lTSS",
+      "value" : 59
+    }, {
+      "display" : "lRSS",
+      "value" : 60
+    }, {
+      "display" : "lAltitudeMenu",
+      "value" : 998
+    }, {
+      "display" : "lAltitude",
+      "value" : 51
+    }, {
+      "display" : "lElevationGain",
+      "value" : 52
+    }, {
+      "display" : "lElevationLoss",
+      "value" : 53
+    }, {
+      "display" : "lVertpace",
+      "value" : 67
+    }, {
+      "display" : "lVAM_min",
+      "value" : 124
+    }, {
+      "display" : "lVAM_hour",
+      "value" : 108
+    }, {
+      "display" : "lTotalAscentinmpermin",
+      "value" : 125
+    }, {
+      "display" : "lTotalAscentinmperhour",
+      "value" : 126
+    }, {
+      "display" : "lVertgrade",
+      "value" : 131
+    }, {
+      "display" : "lTemp",
+      "value" : 89
+    }, {
+      "display" : "lTempeTemp",
+      "value" : 105
+    }, {
+      "display" : "lMiscellaneousMenu",
+      "value" : 989
+    }, {
+      "display" : "lBatteryPerc",
+      "value" : 123
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pMiddleRightMetric",
+    "valueType" : "number",
+    "defaultValue" : 50,
+    "configTitle" : "lMiddleRightMetric",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lDistanceMenu",
+      "value" : 991
+    }, {
+      "display" : "lDistDistance",
+      "value" : 4
+    }, {
+      "display" : "lDistLap",
+      "value" : 5
+    }, {
+      "display" : "lDistLastLap",
+      "value" : 6
+    }, {
+      "display" : "lAvgLapD",
+      "value" : 7
+    }, {
+      "display" : "ldistanceToNextPoint",
+      "value" : 81
+    }, {
+      "display" : "ldistanceToDestination",
+      "value" : 82
+    }, {
+      "display" : "lPaceMenu",
+      "value" : 992
+    }, {
+      "display" : "lCurrentPace",
+      "value" : 8
+    }, {
+      "display" : "lPaceper100m",
+      "value" : 55
+    }, {
+      "display" : "lLLPaceper100m",
+      "value" : 88
+    }, {
+      "display" : "lPaceper3km",
+      "value" : 16
+    }, {
+      "display" : "lPaceper5km",
+      "value" : 9
+    }, {
+      "display" : "lPaceper300km",
+      "value" : 17
+    }, {
+      "display" : "lLapPace",
+      "value" : 10
+    }, {
+      "display" : "lLastLapPace",
+      "value" : 11
+    }, {
+      "display" : "lAvgPace",
+      "value" : 12
+    }, {
+      "display" : "lSpeedMenu",
+      "value" : 994
+    }, {
+      "display" : "lCurrentSpeed",
+      "value" : 40
+    }, {
+      "display" : "lAverage3secSpeed",
+      "value" : 62
+    }, {
+      "display" : "lAverage5secSpeed",
+      "value" : 41
+    }, {
+      "display" : "lAverage30secSpeed",
+      "value" : 63
+    }, {
+      "display" : "lLapSpeed",
+      "value" : 42
+    }, {
+      "display" : "lLLSpeed",
+      "value" : 43
+    }, {
+      "display" : "lAverageSpeed",
+      "value" : 44
+    }, {
+      "display" : "lCadenceMenu",
+      "value" : 999
+    }, {
+      "display" : "lCadence",
+      "value" : 50
+    }, {
+      "display" : "lRCadence",
+      "value" : 61
+    }, {
+      "display" : "lLapCadence",
+      "value" : 90
+    }, {
+      "display" : "lLLCadence",
+      "value" : 91
+    }, {
+      "display" : "lAveraCadence",
+      "value" : 92
+    }, {
+      "display" : "lgroundContactBalance",
+      "value" : 109
+    }, {
+      "display" : "lgroundContactTime",
+      "value" : 110
+    }, {
+      "display" : "lstanceTime",
+      "value" : 111
+    }, {
+      "display" : "lstepLength",
+      "value" : 113
+    }, {
+      "display" : "lverticalOscillation",
+      "value" : 114
+    }, {
+      "display" : "lverticalRatio",
+      "value" : 115
+    }, {
+      "display" : "lETAMenu",
+      "value" : 993
+    }, {
+      "display" : "lETArequiredpace",
+      "value" : 13
+    }, {
+      "display" : "lHRMenu",
+      "value" : 995
+    }, {
+      "display" : "lHeartrate",
+      "value" : 45
+    }, {
+      "display" : "lHeartrateZone",
+      "value" : 46
+    }, {
+      "display" : "lHR3sec",
+      "value" : 130
+    }, {
+      "display" : "lLapHeartrate",
+      "value" : 47
+    }, {
+      "display" : "lLLHeartrate",
+      "value" : 48
+    }, {
+      "display" : "lAveraHeartrate",
+      "value" : 49
+    }, {
+      "display" : "lLastLapMaxHR",
+      "value" : 132
+    }, {
+      "display" : "lLastLapMinHR",
+      "value" : 133
+    }, {
+      "display" : "lpercMaxHR",
+      "value" : 83
+    }, {
+      "display" : "lLpercMaxHR",
+      "value" : 84
+    }, {
+      "display" : "lLLpercMaxHR",
+      "value" : 85
+    }, {
+      "display" : "lApercMaxHR",
+      "value" : 86
+    }, {
+      "display" : "lSPowerMenu",
+      "value" : 996
+    }, {
+      "display" : "lCalcPwrTempcorrect",
+      "value" : 106
+    }, {
+      "display" : "lSPower",
+      "value" : 20
+    }, {
+      "display" : "lNPower",
+      "value" : 57
+    }, {
+      "display" : "lSPowerzone",
+      "value" : 38
+    }, {
+      "display" : "lAsecPower",
+      "value" : 21
+    }, {
+      "display" : "l3secPowerzone",
+      "value" : 99
+    }, {
+      "display" : "lPowper5sec",
+      "value" : 70
+    }, {
+      "display" : "l5secPowerzone",
+      "value" : 100
+    }, {
+      "display" : "lPowper10sec",
+      "value" : 39
+    }, {
+      "display" : "l10secPowerzone",
+      "value" : 101
+    }, {
+      "display" : "lPowper300km",
+      "value" : 37
+    }, {
+      "display" : "lLPower",
+      "value" : 22
+    }, {
+      "display" : "lLapPowerzone",
+      "value" : 102
+    }, {
+      "display" : "lLLPower",
+      "value" : 23
+    }, {
+      "display" : "lLLapPowerzone",
+      "value" : 103
+    }, {
+      "display" : "lAPower",
+      "value" : 24
+    }, {
+      "display" : "lAverPowerzone",
+      "value" : 104
+    }, {
+      "display" : "lMaxPwr",
+      "value" : 80
+    }, {
+      "display" : "lLastLapMaxPwr",
+      "value" : 134
+    }, {
+      "display" : "lLastLapMinPwr",
+      "value" : 135
+    }, {
+      "display" : "lpercFTP",
+      "value" : 71
+    }, {
+      "display" : "lLpercFTP",
+      "value" : 73
+    }, {
+      "display" : "lLLpercFTP",
+      "value" : 74
+    }, {
+      "display" : "lApercFTP",
+      "value" : 75
+    }, {
+      "display" : "lpercFTP3s",
+      "value" : 72
+    }, {
+      "display" : "lpercFTP5s",
+      "value" : 76
+    }, {
+      "display" : "lpercFTP10s",
+      "value" : 77
+    }, {
+      "display" : "lpercFTPsec",
+      "value" : 78
+    }, {
+      "display" : "lWorkoutMenu",
+      "value" : 1000
+    }, {
+      "display" : "lPtargetcorrect",
+      "value" : 107
+    }, {
+      "display" : "lLtarget",
+      "value" : 117
+    }, {
+      "display" : "lHtarget",
+      "value" : 118
+    }, {
+      "display" : "lLperctarget",
+      "value" : 119
+    }, {
+      "display" : "lHperctarget",
+      "value" : 120
+    }, {
+      "display" : "lStepnumber",
+      "value" : 121
+    }, {
+      "display" : "lReamingTimeOfStep",
+      "value" : 122
+    }, {
+      "display" : "lPIMenu",
+      "value" : 997
+    }, {
+      "display" : "lCEIndex",
+      "value" : 31
+    }, {
+      "display" : "lLEIndex",
+      "value" : 25
+    }, {
+      "display" : "lLLEIndex",
+      "value" : 26
+    }, {
+      "display" : "lAEIndex",
+      "value" : 27
+    }, {
+      "display" : "lCEFactor",
+      "value" : 32
+    }, {
+      "display" : "lLEFactor",
+      "value" : 28
+    }, {
+      "display" : "lLLEFactor",
+      "value" : 29
+    }, {
+      "display" : "lAEFactor",
+      "value" : 30
+    }, {
+      "display" : "lCurRE",
+      "value" : 93
+    }, {
+      "display" : "l3secRE",
+      "value" : 94
+    }, {
+      "display" : "l5secRE",
+      "value" : 95
+    }, {
+      "display" : "lLapE",
+      "value" : 96
+    }, {
+      "display" : "lAverRE",
+      "value" : 98
+    }, {
+      "display" : "lCP2HRratio",
+      "value" : 36
+    }, {
+      "display" : "lLP2HRratio",
+      "value" : 33
+    }, {
+      "display" : "lLLP2HRratio",
+      "value" : 34
+    }, {
+      "display" : "lAP2HRratio",
+      "value" : 35
+    }, {
+      "display" : "lTEffect",
+      "value" : 54
+    }, {
+      "display" : "lkCalories",
+      "value" : 87
+    }, {
+      "display" : "lIntensityFactor",
+      "value" : 58
+    }, {
+      "display" : "lTSS",
+      "value" : 59
+    }, {
+      "display" : "lRSS",
+      "value" : 60
+    }, {
+      "display" : "lAltitudeMenu",
+      "value" : 998
+    }, {
+      "display" : "lAltitude",
+      "value" : 51
+    }, {
+      "display" : "lElevationGain",
+      "value" : 52
+    }, {
+      "display" : "lElevationLoss",
+      "value" : 53
+    }, {
+      "display" : "lVertpace",
+      "value" : 67
+    }, {
+      "display" : "lVAM_min",
+      "value" : 124
+    }, {
+      "display" : "lVAM_hour",
+      "value" : 108
+    }, {
+      "display" : "lTotalAscentinmpermin",
+      "value" : 125
+    }, {
+      "display" : "lTotalAscentinmperhour",
+      "value" : 126
+    }, {
+      "display" : "lVertgrade",
+      "value" : 131
+    }, {
+      "display" : "lTemp",
+      "value" : 89
+    }, {
+      "display" : "lTempeTemp",
+      "value" : 105
+    }, {
+      "display" : "lMiscellaneousMenu",
+      "value" : 989
+    }, {
+      "display" : "lBatteryPerc",
+      "value" : 123
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pBottomLeftMetric",
+    "valueType" : "number",
+    "defaultValue" : 20,
+    "configTitle" : "lBottomLeftMetric",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lTimeMenu",
+      "value" : 990
+    }, {
+      "display" : "lTimerTimer",
+      "value" : 0
+    }, {
+      "display" : "lTimerLap",
+      "value" : 1
+    }, {
+      "display" : "lTimerLastLap",
+      "value" : 2
+    }, {
+      "display" : "lTimerAvgLap",
+      "value" : 3
+    }, {
+      "display" : "lElapsed",
+      "value" : 116
+    }, {
+      "display" : "lDistanceMenu",
+      "value" : 991
+    }, {
+      "display" : "lDistDistance",
+      "value" : 4
+    }, {
+      "display" : "lDistLap",
+      "value" : 5
+    }, {
+      "display" : "lDistLastLap",
+      "value" : 6
+    }, {
+      "display" : "lAvgLapD",
+      "value" : 7
+    }, {
+      "display" : "lPaceMenu",
+      "value" : 992
+    }, {
+      "display" : "lCurrentPace",
+      "value" : 8
+    }, {
+      "display" : "lPaceper100m",
+      "value" : 55
+    }, {
+      "display" : "lLLPaceper100m",
+      "value" : 88
+    }, {
+      "display" : "lPaceper3km",
+      "value" : 16
+    }, {
+      "display" : "lPaceper5km",
+      "value" : 9
+    }, {
+      "display" : "lPaceper300km",
+      "value" : 17
+    }, {
+      "display" : "lLapPace",
+      "value" : 10
+    }, {
+      "display" : "lLastLapPace",
+      "value" : 11
+    }, {
+      "display" : "lAvgPace",
+      "value" : 12
+    }, {
+      "display" : "ldistanceToNextPoint",
+      "value" : 81
+    }, {
+      "display" : "ldistanceToDestination",
+      "value" : 82
+    }, {
+      "display" : "lSpeedMenu",
+      "value" : 994
+    }, {
+      "display" : "lCurrentSpeed",
+      "value" : 40
+    }, {
+      "display" : "lAverage3secSpeed",
+      "value" : 62
+    }, {
+      "display" : "lAverage5secSpeed",
+      "value" : 41
+    }, {
+      "display" : "lAverage30secSpeed",
+      "value" : 63
+    }, {
+      "display" : "lLapSpeed",
+      "value" : 42
+    }, {
+      "display" : "lLLSpeed",
+      "value" : 43
+    }, {
+      "display" : "lAverageSpeed",
+      "value" : 44
+    }, {
+      "display" : "lCadenceMenu",
+      "value" : 999
+    }, {
+      "display" : "lCadence",
+      "value" : 50
+    }, {
+      "display" : "lRCadence",
+      "value" : 61
+    }, {
+      "display" : "lLapCadence",
+      "value" : 90
+    }, {
+      "display" : "lLLCadence",
+      "value" : 91
+    }, {
+      "display" : "lAveraCadence",
+      "value" : 92
+    }, {
+      "display" : "lgroundContactBalance",
+      "value" : 109
+    }, {
+      "display" : "lgroundContactTime",
+      "value" : 110
+    }, {
+      "display" : "lstanceTime",
+      "value" : 111
+    }, {
+      "display" : "lstepLength",
+      "value" : 113
+    }, {
+      "display" : "lverticalOscillation",
+      "value" : 114
+    }, {
+      "display" : "lverticalRatio",
+      "value" : 115
+    }, {
+      "display" : "lETAMenu",
+      "value" : 993
+    }, {
+      "display" : "lETArequiredpace",
+      "value" : 13
+    }, {
+      "display" : "lETA",
+      "value" : 14
+    }, {
+      "display" : "lETAdeviation",
+      "value" : 15
+    }, {
+      "display" : "lHRMenu",
+      "value" : 995
+    }, {
+      "display" : "lHeartrate",
+      "value" : 45
+    }, {
+      "display" : "lHeartrateZone",
+      "value" : 46
+    }, {
+      "display" : "lHR3sec",
+      "value" : 130
+    }, {
+      "display" : "lLapHeartrate",
+      "value" : 47
+    }, {
+      "display" : "lLLHeartrate",
+      "value" : 48
+    }, {
+      "display" : "lAveraHeartrate",
+      "value" : 49
+    }, {
+      "display" : "lLastLapMaxHR",
+      "value" : 132
+    }, {
+      "display" : "lLastLapMinHR",
+      "value" : 133
+    }, {
+      "display" : "lpercMaxHR",
+      "value" : 83
+    }, {
+      "display" : "lLpercMaxHR",
+      "value" : 84
+    }, {
+      "display" : "lLLpercMaxHR",
+      "value" : 85
+    }, {
+      "display" : "lApercMaxHR",
+      "value" : 86
+    }, {
+      "display" : "lSPowerMenu",
+      "value" : 996
+    }, {
+      "display" : "lCalcPwrTempcorrect",
+      "value" : 106
+    }, {
+      "display" : "lSPower",
+      "value" : 20
+    }, {
+      "display" : "lNPower",
+      "value" : 57
+    }, {
+      "display" : "lSPowerzone",
+      "value" : 38
+    }, {
+      "display" : "lAsecPower",
+      "value" : 21
+    }, {
+      "display" : "l3secPowerzone",
+      "value" : 99
+    }, {
+      "display" : "lPowper5sec",
+      "value" : 70
+    }, {
+      "display" : "l5secPowerzone",
+      "value" : 100
+    }, {
+      "display" : "lPowper10sec",
+      "value" : 39
+    }, {
+      "display" : "l10secPowerzone",
+      "value" : 101
+    }, {
+      "display" : "lPowper300km",
+      "value" : 37
+    }, {
+      "display" : "lLPower",
+      "value" : 22
+    }, {
+      "display" : "lLapPowerzone",
+      "value" : 102
+    }, {
+      "display" : "lLLPower",
+      "value" : 23
+    }, {
+      "display" : "lLLapPowerzone",
+      "value" : 103
+    }, {
+      "display" : "lAPower",
+      "value" : 24
+    }, {
+      "display" : "lAverPowerzone",
+      "value" : 104
+    }, {
+      "display" : "lMaxPwr",
+      "value" : 80
+    }, {
+      "display" : "lLastLapMaxPwr",
+      "value" : 134
+    }, {
+      "display" : "lLastLapMinPwr",
+      "value" : 135
+    }, {
+      "display" : "lpercFTP",
+      "value" : 71
+    }, {
+      "display" : "lLpercFTP",
+      "value" : 73
+    }, {
+      "display" : "lLLpercFTP",
+      "value" : 74
+    }, {
+      "display" : "lApercFTP",
+      "value" : 75
+    }, {
+      "display" : "lpercFTP3s",
+      "value" : 72
+    }, {
+      "display" : "lpercFTP5s",
+      "value" : 76
+    }, {
+      "display" : "lpercFTP10s",
+      "value" : 77
+    }, {
+      "display" : "lpercFTPsec",
+      "value" : 78
+    }, {
+      "display" : "lWorkoutMenu",
+      "value" : 1000
+    }, {
+      "display" : "lPtargetcorrect",
+      "value" : 107
+    }, {
+      "display" : "lLtarget",
+      "value" : 117
+    }, {
+      "display" : "lHtarget",
+      "value" : 118
+    }, {
+      "display" : "lLperctarget",
+      "value" : 119
+    }, {
+      "display" : "lHperctarget",
+      "value" : 120
+    }, {
+      "display" : "lStepnumber",
+      "value" : 121
+    }, {
+      "display" : "lReamingTimeOfStep",
+      "value" : 122
+    }, {
+      "display" : "lPIMenu",
+      "value" : 997
+    }, {
+      "display" : "lCEIndex",
+      "value" : 31
+    }, {
+      "display" : "lLEIndex",
+      "value" : 25
+    }, {
+      "display" : "lLLEIndex",
+      "value" : 26
+    }, {
+      "display" : "lAEIndex",
+      "value" : 27
+    }, {
+      "display" : "lCEFactor",
+      "value" : 32
+    }, {
+      "display" : "lLEFactor",
+      "value" : 28
+    }, {
+      "display" : "lLLEFactor",
+      "value" : 29
+    }, {
+      "display" : "lAEFactor",
+      "value" : 30
+    }, {
+      "display" : "lCurRE",
+      "value" : 93
+    }, {
+      "display" : "l3secRE",
+      "value" : 94
+    }, {
+      "display" : "l5secRE",
+      "value" : 95
+    }, {
+      "display" : "lLapE",
+      "value" : 96
+    }, {
+      "display" : "lAverRE",
+      "value" : 98
+    }, {
+      "display" : "lCP2HRratio",
+      "value" : 36
+    }, {
+      "display" : "lLP2HRratio",
+      "value" : 33
+    }, {
+      "display" : "lLLP2HRratio",
+      "value" : 34
+    }, {
+      "display" : "lAP2HRratio",
+      "value" : 35
+    }, {
+      "display" : "lTEffect",
+      "value" : 54
+    }, {
+      "display" : "lkCalories",
+      "value" : 87
+    }, {
+      "display" : "lIntensityFactor",
+      "value" : 58
+    }, {
+      "display" : "lTSS",
+      "value" : 59
+    }, {
+      "display" : "lRSS",
+      "value" : 60
+    }, {
+      "display" : "lAltitudeMenu",
+      "value" : 998
+    }, {
+      "display" : "lAltitude",
+      "value" : 51
+    }, {
+      "display" : "lElevationGain",
+      "value" : 52
+    }, {
+      "display" : "lElevationLoss",
+      "value" : 53
+    }, {
+      "display" : "lVertpace",
+      "value" : 67
+    }, {
+      "display" : "lVAM_min",
+      "value" : 124
+    }, {
+      "display" : "lVAM_hour",
+      "value" : 108
+    }, {
+      "display" : "lTotalAscentinmpermin",
+      "value" : 125
+    }, {
+      "display" : "lTotalAscentinmperhour",
+      "value" : 126
+    }, {
+      "display" : "lVertgrade",
+      "value" : 131
+    }, {
+      "display" : "lTemp",
+      "value" : 89
+    }, {
+      "display" : "lTempeTemp",
+      "value" : 105
+    }, {
+      "display" : "lMiscellaneousMenu",
+      "value" : 989
+    }, {
+      "display" : "lBatteryPerc",
+      "value" : 123
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pBottomRightMetric",
+    "valueType" : "number",
+    "defaultValue" : 22,
+    "configTitle" : "lBottomRightMetric",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lTimeMenu",
+      "value" : 990
+    }, {
+      "display" : "lTimerTimer",
+      "value" : 0
+    }, {
+      "display" : "lTimerLap",
+      "value" : 1
+    }, {
+      "display" : "lTimerLastLap",
+      "value" : 2
+    }, {
+      "display" : "lTimerAvgLap",
+      "value" : 3
+    }, {
+      "display" : "lElapsed",
+      "value" : 116
+    }, {
+      "display" : "lDistanceMenu",
+      "value" : 991
+    }, {
+      "display" : "lDistDistance",
+      "value" : 4
+    }, {
+      "display" : "lDistLap",
+      "value" : 5
+    }, {
+      "display" : "lDistLastLap",
+      "value" : 6
+    }, {
+      "display" : "lAvgLapD",
+      "value" : 7
+    }, {
+      "display" : "lPaceMenu",
+      "value" : 992
+    }, {
+      "display" : "lCurrentPace",
+      "value" : 8
+    }, {
+      "display" : "lPaceper100m",
+      "value" : 55
+    }, {
+      "display" : "lLLPaceper100m",
+      "value" : 88
+    }, {
+      "display" : "lPaceper3km",
+      "value" : 16
+    }, {
+      "display" : "lPaceper5km",
+      "value" : 9
+    }, {
+      "display" : "lPaceper300km",
+      "value" : 17
+    }, {
+      "display" : "lLapPace",
+      "value" : 10
+    }, {
+      "display" : "lLastLapPace",
+      "value" : 11
+    }, {
+      "display" : "lAvgPace",
+      "value" : 12
+    }, {
+      "display" : "ldistanceToNextPoint",
+      "value" : 81
+    }, {
+      "display" : "ldistanceToDestination",
+      "value" : 82
+    }, {
+      "display" : "lSpeedMenu",
+      "value" : 994
+    }, {
+      "display" : "lCurrentSpeed",
+      "value" : 40
+    }, {
+      "display" : "lAverage3secSpeed",
+      "value" : 62
+    }, {
+      "display" : "lAverage5secSpeed",
+      "value" : 41
+    }, {
+      "display" : "lAverage30secSpeed",
+      "value" : 63
+    }, {
+      "display" : "lLapSpeed",
+      "value" : 42
+    }, {
+      "display" : "lLLSpeed",
+      "value" : 43
+    }, {
+      "display" : "lAverageSpeed",
+      "value" : 44
+    }, {
+      "display" : "lCadenceMenu",
+      "value" : 999
+    }, {
+      "display" : "lCadence",
+      "value" : 50
+    }, {
+      "display" : "lRCadence",
+      "value" : 61
+    }, {
+      "display" : "lLapCadence",
+      "value" : 90
+    }, {
+      "display" : "lLLCadence",
+      "value" : 91
+    }, {
+      "display" : "lAveraCadence",
+      "value" : 92
+    }, {
+      "display" : "lgroundContactBalance",
+      "value" : 109
+    }, {
+      "display" : "lgroundContactTime",
+      "value" : 110
+    }, {
+      "display" : "lstanceTime",
+      "value" : 111
+    }, {
+      "display" : "lstepLength",
+      "value" : 113
+    }, {
+      "display" : "lverticalOscillation",
+      "value" : 114
+    }, {
+      "display" : "lverticalRatio",
+      "value" : 115
+    }, {
+      "display" : "lETAMenu",
+      "value" : 993
+    }, {
+      "display" : "lETArequiredpace",
+      "value" : 13
+    }, {
+      "display" : "lETA",
+      "value" : 14
+    }, {
+      "display" : "lETAdeviation",
+      "value" : 15
+    }, {
+      "display" : "lHRMenu",
+      "value" : 995
+    }, {
+      "display" : "lHeartrate",
+      "value" : 45
+    }, {
+      "display" : "lHeartrateZone",
+      "value" : 46
+    }, {
+      "display" : "lHR3sec",
+      "value" : 130
+    }, {
+      "display" : "lLapHeartrate",
+      "value" : 47
+    }, {
+      "display" : "lLLHeartrate",
+      "value" : 48
+    }, {
+      "display" : "lAveraHeartrate",
+      "value" : 49
+    }, {
+      "display" : "lLastLapMaxHR",
+      "value" : 132
+    }, {
+      "display" : "lLastLapMinHR",
+      "value" : 133
+    }, {
+      "display" : "lpercMaxHR",
+      "value" : 83
+    }, {
+      "display" : "lLpercMaxHR",
+      "value" : 84
+    }, {
+      "display" : "lLLpercMaxHR",
+      "value" : 85
+    }, {
+      "display" : "lApercMaxHR",
+      "value" : 86
+    }, {
+      "display" : "lSPowerMenu",
+      "value" : 996
+    }, {
+      "display" : "lCalcPwrTempcorrect",
+      "value" : 106
+    }, {
+      "display" : "lSPower",
+      "value" : 20
+    }, {
+      "display" : "lNPower",
+      "value" : 57
+    }, {
+      "display" : "lSPowerzone",
+      "value" : 38
+    }, {
+      "display" : "lAsecPower",
+      "value" : 21
+    }, {
+      "display" : "l3secPowerzone",
+      "value" : 99
+    }, {
+      "display" : "lPowper5sec",
+      "value" : 70
+    }, {
+      "display" : "l5secPowerzone",
+      "value" : 100
+    }, {
+      "display" : "lPowper10sec",
+      "value" : 39
+    }, {
+      "display" : "l10secPowerzone",
+      "value" : 101
+    }, {
+      "display" : "lPowper300km",
+      "value" : 37
+    }, {
+      "display" : "lLPower",
+      "value" : 22
+    }, {
+      "display" : "lLapPowerzone",
+      "value" : 102
+    }, {
+      "display" : "lLLPower",
+      "value" : 23
+    }, {
+      "display" : "lLLapPowerzone",
+      "value" : 103
+    }, {
+      "display" : "lAPower",
+      "value" : 24
+    }, {
+      "display" : "lAverPowerzone",
+      "value" : 104
+    }, {
+      "display" : "lMaxPwr",
+      "value" : 80
+    }, {
+      "display" : "lLastLapMaxPwr",
+      "value" : 134
+    }, {
+      "display" : "lLastLapMinPwr",
+      "value" : 135
+    }, {
+      "display" : "lpercFTP",
+      "value" : 71
+    }, {
+      "display" : "lLpercFTP",
+      "value" : 73
+    }, {
+      "display" : "lLLpercFTP",
+      "value" : 74
+    }, {
+      "display" : "lApercFTP",
+      "value" : 75
+    }, {
+      "display" : "lpercFTP3s",
+      "value" : 72
+    }, {
+      "display" : "lpercFTP5s",
+      "value" : 76
+    }, {
+      "display" : "lpercFTP10s",
+      "value" : 77
+    }, {
+      "display" : "lpercFTPsec",
+      "value" : 78
+    }, {
+      "display" : "lWorkoutMenu",
+      "value" : 1000
+    }, {
+      "display" : "lPtargetcorrect",
+      "value" : 107
+    }, {
+      "display" : "lLtarget",
+      "value" : 117
+    }, {
+      "display" : "lHtarget",
+      "value" : 118
+    }, {
+      "display" : "lLperctarget",
+      "value" : 119
+    }, {
+      "display" : "lHperctarget",
+      "value" : 120
+    }, {
+      "display" : "lStepnumber",
+      "value" : 121
+    }, {
+      "display" : "lReamingTimeOfStep",
+      "value" : 122
+    }, {
+      "display" : "lPIMenu",
+      "value" : 997
+    }, {
+      "display" : "lCEIndex",
+      "value" : 31
+    }, {
+      "display" : "lLEIndex",
+      "value" : 25
+    }, {
+      "display" : "lLLEIndex",
+      "value" : 26
+    }, {
+      "display" : "lAEIndex",
+      "value" : 27
+    }, {
+      "display" : "lCEFactor",
+      "value" : 32
+    }, {
+      "display" : "lLEFactor",
+      "value" : 28
+    }, {
+      "display" : "lLLEFactor",
+      "value" : 29
+    }, {
+      "display" : "lAEFactor",
+      "value" : 30
+    }, {
+      "display" : "lCurRE",
+      "value" : 93
+    }, {
+      "display" : "l3secRE",
+      "value" : 94
+    }, {
+      "display" : "l5secRE",
+      "value" : 95
+    }, {
+      "display" : "lLapE",
+      "value" : 96
+    }, {
+      "display" : "lAverRE",
+      "value" : 98
+    }, {
+      "display" : "lCP2HRratio",
+      "value" : 36
+    }, {
+      "display" : "lLP2HRratio",
+      "value" : 33
+    }, {
+      "display" : "lLLP2HRratio",
+      "value" : 34
+    }, {
+      "display" : "lAP2HRratio",
+      "value" : 35
+    }, {
+      "display" : "lTEffect",
+      "value" : 54
+    }, {
+      "display" : "lkCalories",
+      "value" : 87
+    }, {
+      "display" : "lIntensityFactor",
+      "value" : 58
+    }, {
+      "display" : "lTSS",
+      "value" : 59
+    }, {
+      "display" : "lRSS",
+      "value" : 60
+    }, {
+      "display" : "lAltitudeMenu",
+      "value" : 998
+    }, {
+      "display" : "lAltitude",
+      "value" : 51
+    }, {
+      "display" : "lElevationGain",
+      "value" : 52
+    }, {
+      "display" : "lElevationLoss",
+      "value" : 53
+    }, {
+      "display" : "lVertpace",
+      "value" : 67
+    }, {
+      "display" : "lVAM_min",
+      "value" : 124
+    }, {
+      "display" : "lVAM_hour",
+      "value" : 108
+    }, {
+      "display" : "lTotalAscentinmpermin",
+      "value" : 125
+    }, {
+      "display" : "lTotalAscentinmperhour",
+      "value" : 126
+    }, {
+      "display" : "lVertgrade",
+      "value" : 131
+    }, {
+      "display" : "lTemp",
+      "value" : 89
+    }, {
+      "display" : "lTempeTemp",
+      "value" : 105
+    }, {
+      "display" : "lMiscellaneousMenu",
+      "value" : 989
+    }, {
+      "display" : "lBatteryPerc",
+      "value" : 123
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pClockFieldMetric",
+    "valueType" : "number",
+    "defaultValue" : 46,
+    "configTitle" : "lClockFieldMetric",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : [ {
+      "display" : "lDistanceMenu",
+      "value" : 991
+    }, {
+      "display" : "lDistDistance",
+      "value" : 4
+    }, {
+      "display" : "lDistLap",
+      "value" : 5
+    }, {
+      "display" : "lDistLastLap",
+      "value" : 6
+    }, {
+      "display" : "lAvgLapD",
+      "value" : 7
+    }, {
+      "display" : "lPaceMenu",
+      "value" : 992
+    }, {
+      "display" : "lCurrentPace",
+      "value" : 8
+    }, {
+      "display" : "lPaceper100m",
+      "value" : 55
+    }, {
+      "display" : "lLLPaceper100m",
+      "value" : 88
+    }, {
+      "display" : "lPaceper3km",
+      "value" : 16
+    }, {
+      "display" : "lPaceper5km",
+      "value" : 9
+    }, {
+      "display" : "lPaceper300km",
+      "value" : 17
+    }, {
+      "display" : "lLapPace",
+      "value" : 10
+    }, {
+      "display" : "lLastLapPace",
+      "value" : 11
+    }, {
+      "display" : "lAvgPace",
+      "value" : 12
+    }, {
+      "display" : "ldistanceToNextPoint",
+      "value" : 81
+    }, {
+      "display" : "ldistanceToDestination",
+      "value" : 82
+    }, {
+      "display" : "lETArequiredpace",
+      "value" : 13
+    }, {
+      "display" : "lSpeedMenu",
+      "value" : 994
+    }, {
+      "display" : "lCurrentSpeed",
+      "value" : 40
+    }, {
+      "display" : "lAverage3secSpeed",
+      "value" : 62
+    }, {
+      "display" : "lAverage5secSpeed",
+      "value" : 41
+    }, {
+      "display" : "lAverage30secSpeed",
+      "value" : 63
+    }, {
+      "display" : "lLapSpeed",
+      "value" : 42
+    }, {
+      "display" : "lLLSpeed",
+      "value" : 43
+    }, {
+      "display" : "lAverageSpeed",
+      "value" : 44
+    }, {
+      "display" : "lCadenceMenu",
+      "value" : 999
+    }, {
+      "display" : "lCadence",
+      "value" : 50
+    }, {
+      "display" : "lRCadence",
+      "value" : 61
+    }, {
+      "display" : "lLapCadence",
+      "value" : 90
+    }, {
+      "display" : "lLLCadence",
+      "value" : 91
+    }, {
+      "display" : "lAveraCadence",
+      "value" : 92
+    }, {
+      "display" : "lgroundContactBalance",
+      "value" : 109
+    }, {
+      "display" : "lgroundContactTime",
+      "value" : 110
+    }, {
+      "display" : "lstanceTime",
+      "value" : 111
+    }, {
+      "display" : "lstepLength",
+      "value" : 113
+    }, {
+      "display" : "lverticalOscillation",
+      "value" : 114
+    }, {
+      "display" : "lverticalRatio",
+      "value" : 115
+    }, {
+      "display" : "lHRMenu",
+      "value" : 995
+    }, {
+      "display" : "lHeartrate",
+      "value" : 45
+    }, {
+      "display" : "lHeartrateZone",
+      "value" : 46
+    }, {
+      "display" : "lHR3sec",
+      "value" : 130
+    }, {
+      "display" : "lLapHeartrate",
+      "value" : 47
+    }, {
+      "display" : "lLLHeartrate",
+      "value" : 48
+    }, {
+      "display" : "lAveraHeartrate",
+      "value" : 49
+    }, {
+      "display" : "lLastLapMaxHR",
+      "value" : 132
+    }, {
+      "display" : "lLastLapMinHR",
+      "value" : 133
+    }, {
+      "display" : "lpercMaxHR",
+      "value" : 83
+    }, {
+      "display" : "lLpercMaxHR",
+      "value" : 84
+    }, {
+      "display" : "lLLpercMaxHR",
+      "value" : 85
+    }, {
+      "display" : "lApercMaxHR",
+      "value" : 86
+    }, {
+      "display" : "lWorkoutMenu",
+      "value" : 1000
+    }, {
+      "display" : "lPtargetcorrect",
+      "value" : 107
+    }, {
+      "display" : "lStepnumber",
+      "value" : 121
+    }, {
+      "display" : "lAltitudeMenu",
+      "value" : 998
+    }, {
+      "display" : "lAltitude",
+      "value" : 51
+    }, {
+      "display" : "lElevationGain",
+      "value" : 52
+    }, {
+      "display" : "lElevationLoss",
+      "value" : 53
+    }, {
+      "display" : "lVertpace",
+      "value" : 67
+    }, {
+      "display" : "lVAM_min",
+      "value" : 124
+    }, {
+      "display" : "lVAM_hour",
+      "value" : 108
+    }, {
+      "display" : "lTotalAscentinmpermin",
+      "value" : 125
+    }, {
+      "display" : "lTotalAscentinmperhour",
+      "value" : 126
+    }, {
+      "display" : "lVertgrade",
+      "value" : 131
+    }, {
+      "display" : "lTemp",
+      "value" : 89
+    }, {
+      "display" : "lTempeTemp",
+      "value" : 105
+    }, {
+      "display" : "lPIMenu",
+      "value" : 997
+    }, {
+      "display" : "lCEFactor",
+      "value" : 32
+    }, {
+      "display" : "lLEFactor",
+      "value" : 28
+    }, {
+      "display" : "lLLEFactor",
+      "value" : 29
+    }, {
+      "display" : "lAEFactor",
+      "value" : 30
+    }, {
+      "display" : "lTEffect",
+      "value" : 54
+    }, {
+      "display" : "lkCalories",
+      "value" : 87
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pGarminColors",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "lGarminColors",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pdisablelabel1",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "ldisablelabel1",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pdisablelabel2",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "ldisablelabel2",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pdisablelabel3",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "ldisablelabel3",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pdisablelabel4",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "ldisablelabel4",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pdisablelabel5",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "ldisablelabel5",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pdisablelabel6",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "ldisablelabel6",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "pdisablelabel7",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "ldisablelabel7",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : true,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "lVAM_min" : "Vertical speed averaged over the last 30 seconds (in meters/minute or feet/minute depending on watch settings)",
+      "lETArequiredpace" : "Required pace to meet required finish time",
+      "lRequiredPower" : "Boundaries of a static powerzone for warning signal, a format required like (227:284)",
+      "l10secPowerzone" : "Powerzone over the last 10 seconds",
+      "lMiddleLeftMetric" : "Middle left field",
+      "lVertgrade" : "Vertical grade in percentages over a certain distance (any distance is allowed, see elsewhere in the settings, but maximum time observed is 5 minutes)",
+      "lNPower" : "Normalized power",
+      "lAveraCadence" : "Average cadence",
+      "lAPower" : "Average running power",
+      "lLinecolorWhite" : "White",
+      "lETAMenu" : "___ETA items___",
+      "lAverage30secSpeed" : "Speed averaged over the last .. seconds in km/mile per hour (max is 300 seconds)",
+      "lRacetimeTitle" : "Enter desired finish time for estimated deviation of finish time (format like 03:59:00 required!)",
+      "lLtarget" : "Lower power boundary of a workout step (not for F5x), from Training peaks etc, corrected by temperature/humidity/altitude if set in settings",
+      "lAverPowerzone" : "Powerzone based on overall average power",
+      "lVertgradeDist" : "Distance in kilometers for the calculation of vertical grade (any distance is allowed, but maximum time observed is 5 minutes)",
+      "lLEFactor" : "Current lap efficiency factor ",
+      "lFTPAltitude" : "Altitude at which Critical power or FTP is determined, for power correction based on altitude",
+      "lHR3sec" : "HR averaged over the last 3 seconds",
+      "lETAfromLap" : "Calculation of ETA based on elapsed time of last lap, instead of total average speed ",
+      "lpercFTP" : "Current power in percentage of FTP",
+      "lTimerAvgLap" : "Average lap time",
+      "lCurrentPoweralert" : "Current running power",
+      "lPtargetcorrect" : "Powertarget in Watt as set in settings or defined by a workout, corrected by temperature/humidity/altitude if set in settings",
+      "lPaceper100m" : "Pace in seconds per 100 meter (for track running)",
+      "lstepLength" : "DOESN'T ALWAYS WORK RunningDynamics step length (in meters or feet depending on watch settings , requires running pod, HRM-run or HRM-tri)",
+      "lLinecolorBlue" : "Blue",
+      "lCadenceMenu" : "___Cadence items___",
+      "lSPowerMenu" : "___Power items___",
+      "lAEIndex" : "Average efficiency index",
+      "lLinecolorRed" : "Red",
+      "lColoringPaceFromAver" : "Use average pace for coloring of the pace field in middle row, instead of pace based on desired finish time",
+      "lShowAMPM" : "Show clock with AM or PM instead of military time ",
+      "lHRMenu" : "___Heartrate items___",
+      "lPaceper5km" : "Pace averaged over the last 5 seconds",
+      "lNoPwrTempcorrect" : "No correction",
+      "lFontalertDarkBlue" : "Dark blue",
+      "lTimerLap" : "Current lap time",
+      "lRoundedPace" : "Show current pace as Rounded Pace",
+      "lAverRE" : "Average Running Effectiveness (as used by Steve Palladino)",
+      "lLinecolorDarkBlue" : "Dark blue",
+      "lBottomRightMetric" : "Bottom right field",
+      "lLapPoweralert" : "Lap power",
+      "lUpperLeftMetric" : "Upper left field",
+      "lRealHumid" : "Current humidity in %, for power correction based on humidity",
+      "lTempePwrTempcorrect" : "Correction based on Tempe temperature (no correction for temperature during first 5 minutes!)",
+      "lRSS" : "Running Stress Score",
+      "lBatteryPerc" : "Battery percentage",
+      "lTemp" : "Current watch temperature",
+      "lLinecolorGray" : "Dark gray",
+      "ldistanceToDestination" : "Distance to destination",
+      "lLpercFTP" : "Lap power in percentage of FTP",
+      "lOnlyPwrCorrFactor" : "Use correction factors for running power only to change powertarget",
+      "lSPower" : "Current running power",
+      "lPowerZones" : "Power zones, a format required like 184:Z1:227:Z2:255:Z3:284:Z4:326:Z5:369",
+      "lLapE" : "Lap Running Effectiveness (as used by Steve Palladino)",
+      "lBlackBackground" : "Use black background instead of white",
+      "lpercFTPsec" : "Power averaged over .. seconds in percentage of FTP (depends on the value of power averaged over the last ... seconds [max is 300 seconds]",
+      "l300secPoweralert" : "Power averaged over the last ... seconds (max is 300 seconds, this metric also needs to be chosen on display!)",
+      "lNoPwrHumidcorrect" : "No correction",
+      "lLLHeartrate" : "Last lap heartrate",
+      "l5secRE" : "Rolling average over the last 5 seconds of Running Effectiveness (as used by Steve Palladino)",
+      "lTimerDisplay" : "Timer field",
+      "lMiscellaneousMenu" : "___Miscellaneous items___",
+      "lCEIndex" : "Current efficiency index ",
+      "lLLP2HRratio" : "Last lap power to heartrate ratio",
+      "lStepnumber" : "Current step number of a workout (not for F5x)",
+      "lFontalertColorLow" : "Font color for power alerts, when under powerzone",
+      "lLLCadence" : "Last lap cadence",
+      "lFontalertBlue" : "Blue",
+      "lgroundContactBalance" : "RunningDynamics instantaneous ground contact balance (0 - 100%, requires running pod, HRM-run or HRM-tri)",
+      "lFontalertGray" : "Dark gray",
+      "lLLEFactor" : "Last lap average efficiency factor ",
+      "lSPowerzone" : "Current powerzone",
+      "lVAM_hour" : "Vertical speed averaged over the last 30 seconds (in meters/hour or feet/hour depending on watch settings)",
+      "lpercFTP10s" : "Power averaged over 10 seconds in percentage of FTP",
+      "l5secPowerzone" : "Powerzone over the last 5 seconds",
+      "lFontalertRed" : "Red",
+      "loverruleWourkout" : "Use a static powerzone for alerts, not powerzones from workout steps",
+      "lFontalertWhite" : "White",
+      "ltempunits" : "Use Fahrenheit instead of Celsius for temperature metrics (Celsius is default)",
+      "lCalcPwrTempcorrect" : "Calculated power correction percentage based on temperature",
+      "lRealAltitude" : "Current altitude, for power correction based on altitude",
+      "ldisablelabel3" : "Disable colored label for middle left metric",
+      "ldisablelabel2" : "Disable colored label for upper right metric",
+      "ldisablelabel1" : "Disable colored label for upper left metric",
+      "lApercMaxHR" : "Average HR in percentage of MaxHR",
+      "lTimeMenu" : "___Time items___",
+      "ldisablelabel7" : "Disable colored label for bottom right metric",
+      "ldisablelabel6" : "Disable colored label for bottom left metric",
+      "ldisablelabel5" : "Disable colored label for middle right metric",
+      "ldisablelabel4" : "Disable colored label for middle middle metric",
+      "lMaxPwr" : "Maximum produced power during activity",
+      "lFTPHumid" : "Humidity in % by which Critical power or FTP is determined, for power correction based on humidity",
+      "lAP2HRratio" : "Average power to heartrate ratio",
+      "lLinecolorYellow" : "Yellow",
+      "lFontalertColorHigh" : "Font color for power alerts, when above powerzone",
+      "lHtarget" : "Upper power boundary of a workout step (not for F5x), from Training peaks etc, corrected by temperature/humidity/altitude if set in settings",
+      "lClockFieldMetric" : "Metric in upper clock/lap field",
+      "lLastLapMaxPwr" : "Maximum/highest power during last lap",
+      "lLLPower" : "Last lap running power",
+      "lPaceper3km" : "Pace averaged over the last 3 seconds",
+      "lAverageSpeed" : "Average speed in km/mile per hour",
+      "lLPower" : "Current lap running power",
+      "lHeartrateZone" : "Heartrate zone ",
+      "lAEFactor" : "Average efficiency factor ",
+      "l5secPoweralert" : "Power averaged over the last 5 seconds",
+      "lLLpercMaxHR" : "Last lap HR in percentage of MaxHR",
+      "lrolavPacmaxsecs" : "Pace or/and speed averaged over the last ... seconds (max is 300 seconds)",
+      "lPowper5sec" : "Power averaged over the last 5 seconds",
+      "lgroundContactTime" : "RunningDynamics instantaneous ground contact time (in milliseconds, requires running pod, HRM-run or HRM-tri)",
+      "lkCalories" : "Used kilocalories",
+      "lTimerLastLap" : "Last lap time",
+      "lETAdeviation" : "Deviation from required finish in hours, minutes and seconds ",
+      "lLLPaceper100m" : "Pace of last lap in seconds per 100 meter (for track running)",
+      "lMiddleRightMetric" : "Middle right field",
+      "lNoPwrAlticorrect" : "No correction",
+      "lAveraHeartrate" : "Average heartrate",
+      "lLastLapMinHR" : "Minimum/lowest heartrate during last lap",
+      "lCurrentPace" : "Current pace",
+      "lTEffect" : "Aerobic training effect",
+      "lFontalertOrange" : "Orange",
+      "lDummysetting4version" : "Version 2.50 of Datarun premium with 7 metrics, main version (dummy setting)",
+      "lDistDistance" : "Total distance",
+      "lBottomLeftMetric" : "Bottom left field",
+      "lLapSpeed" : "Lap speed in km/mile per hour",
+      "lVertgradeDisterror" : "Invalid value",
+      "lLinecolorBlack" : "Black",
+      "lPaceper300km" : "Pace averaged over the last .. seconds (max is 300 seconds)",
+      "lVertpace" : "Vertical speed averaged over the last 5 seconds ",
+      "lPwrTempcorrect" : "Power correction based on temperature",
+      "lManPwrHumidcorrect" : "Correction based on manual set humidity",
+      "lCurrentSpeed" : "Speed in km/mile per hour",
+      "lLapCadence" : "Current lap cadence",
+      "lAltitude" : "Altitude",
+      "lrolavPowmaxsecsError" : "This needs to be a number from 2 too 300",
+      "lApercFTP" : "Average power in percentage of FTP",
+      "lBacklight" : "Force backlight on, regardless of device settings (not for Epix 2)",
+      "lAlertbeep" : "Play sound as warning signal for operating out of powerzone",
+      "lMilClockAltern" : "Alternative for default military clock in upper field",
+      "lTimerTimer" : "Timer",
+      "lFontalertGreen" : "Green",
+      "lLpercMaxHR" : "Lap HR in percentage of MaxHR",
+      "lReamingTimeOfStep" : "Remaining time or distance of the current step of a workout (not for F5x)",
+      "lRCadence" : "Cadence in rotations per minute (for bike use)",
+      "lDistDisplay" : "Distance field",
+      "lLapPwr4alerts" : "Power metric for alerts",
+      "l10secPoweralert" : ">Power averaged over the last 10 seconds",
+      "lShowRedClock" : "Show red clock over all metrics before the start of an activity (useful for a race when the normal clock isn't visible)",
+      "lMaxColoringPace" : "Use 5 colors for coloring of pace field in middle row, instead of 3 colors",
+      "ldistanceToNextPoint" : "Distance to next point",
+      "lIntensityFactor" : "Intensity Factor",
+      "lWeight" : "Weight in kilo's (needed for Running Effectiveness as used by Steve Palladino)",
+      "lCurRE" : "Current Running Effectiveness (as used by Steve Palladino)",
+      "lAvgPace" : "Overall average pace",
+      "lLabelfontbig" : "Use large label font on FR745, FR945(LTE), Marq and Fenix 6 watches (default is on)",
+      "l3secPowerzone" : "Powerzone over the last 3 seconds",
+      "lTempeTemp" : "Current Tempe temperature (requires Tempe!)",
+      "lRacedistanceError" : "Not valid, only numbers allowed!",
+      "lMiddleMiddleMetric" : "Middle middle field",
+      "lHperctarget" : "Upper power boundary of a workout step in % van FTP (not for F5x), from Training peaks etc, corrected by temperature/humidity/altitude if set in settings",
+      "lAltitudeMenu" : "___Altitude and temperature items___",
+      "lAverage5secSpeed" : "Speed averaged over the last 5 seconds in km/mile per hour ",
+      "lFTP" : "Functional treshold power, needed for Intensity factor and Training stress score",
+      "lrolavPacmaxsecsError" : "This needs to be a number from 2 too 300",
+      "lLapHeartrate" : "Current lap heartrate",
+      "lFontalertYellow" : "Yellow",
+      "lCEFactor" : "Current efficiency factor",
+      "lAsecPower" : "Power averaged over the last 3 seconds",
+      "lpercFTP3s" : "Power averaged over 3 seconds in percentage of FTP",
+      "lLinecolorOrange" : "Orange",
+      "lLapPace" : "Current lap pace",
+      "lLastLapPace" : "Last lap pace",
+      "lAvgLapD" : "Average lap distance",
+      "lLLEIndex" : "Last lap efficiency index",
+      "lHeartrate" : "Heartrate",
+      "lLLSpeed" : "Last lap speed in km/mile per hour",
+      "lLinecolor" : "Color of the lines that separate the metrics",
+      "lHeartratefield" : "Heartrate field on middle row",
+      "lLP2HRratio" : "Lap power to heartrate ratio",
+      "lverticalOscillation" : "RunningDynamics instantaneous vertical oscillation (in mm, requires running pod, HRM-run or HRM-tri)",
+      "lShowMilClock" : "Keep clock with military time",
+      "lWarningFreq" : "Frequency for the warning signal for operating out of powerzone",
+      "lPaceMenu" : "___Pace items___",
+      "lWorkoutMenu" : "___Workout items___",
+      "lPwrHumidcorrect" : "Power correction based on humidity",
+      "lLperctarget" : "Lower power boundary of a workout step in % van FTP (not for F5x), from Training peaks etc, corrected by temperature/humidity/altitude if set in settings",
+      "lDistLastLap" : "Last lap distance",
+      "lFTPTemp" : "Temperature in F or C by which Critical power or FTP is determined, for power correction based on temperature",
+      "lElapsed" : "Elapsed time (actual time minus start of timer moment)",
+      "lLastLapMinPwr" : "Minimum/lowest power during last lap",
+      "lElevationGain" : "Elevation gain ",
+      "l3secPoweralert" : "Power averaged over the last 3 seconds",
+      "lpercMaxHR" : "Current HR in percentage of MaxHR",
+      "lFontalertPurple" : "Purple",
+      "lCP2HRratio" : "Current power to heartrate ratio",
+      "lPowper10sec" : "Power averaged over the last 10 seconds",
+      "lLLpercFTP" : "Last lap power in percentage of FTP",
+      "lLastLapMaxHR" : "Maximum/highest heartrate during last lap",
+      "lRacedistanceTitle" : "Enter race distance in meters or thousands of a mile (imperial/statute watch settings) for estimated finish time",
+      "lAveragePoweralert" : "Average power",
+      "lLinecolorGreen" : "Green",
+      "lLEIndex" : "Current lap efficiency index",
+      "lManPwrTempcorrect" : "Correction based on manual set temperature (manually set in settings)",
+      "lDistanceMenu" : "___Distance items___",
+      "lETAfrompace" : "Estimated finished time based on average or last lap pace ",
+      "lPIMenu" : "___Performance indicator items___",
+      "lTotalAscentinmperhour" : "Vertical ascent averaged over the whole activity (in meters/hour or feet/hour depending on watch settings)",
+      "lETA" : "Estimated time of arrival ",
+      "lpercFTP5s" : "Power averaged over 5 seconds in percentage of FTP",
+      "lTempeCalibration" : "Calibration factor for Tempe temperature in tenths of degrees F or C (3 means 0.3 added, -4 means 0.4 subtracted)",
+      "lLLapPowerzone" : "Powerzone for the last lap",
+      "lManTemp" : "Current temperature in F or C, for power correction based on temperature (manual setting instead of being delivered by Tempe)",
+      "lSpeedMenu" : "___Speed items___",
+      "lUpperRightMetric" : "Upper right field",
+      "lPowerTarget" : "Powertarget in Watt, useful when power correction is set only to influence powertarget",
+      "lPowper300km" : "Power averaged over the last .. seconds",
+      "lverticalRatio" : "RunningDynamics vertical ratio (0 - 100%, requires running pod, HRM-run or HRM-tri)",
+      "lFontalertBlack" : "Black",
+      "AppName" : "DR7c0",
+      "lShowlaps" : "Show number of laps ",
+      "lLapPowerzone" : "Powerzone for the current lap",
+      "lDistLap" : "Current lap distance",
+      "lrolavPowmaxsecs" : "Power averaged over the last ... seconds (max is 300 seconds)",
+      "lCP" : "Critical power, needed for Running Stress Score",
+      "lPPPowerZones" : "Power zones for 10 zone system, a format required like Power zones, a format required like 180:Z1:210:Z2:240:Z3:270:Z4:300:Z5:330:Z6:360:Z7:390:Z8:420:Z9:450:Z10:480",
+      "lGarminColors" : "Use Garmin color scheme for label colors (not applicable for Palladino 10 powerzones)",
+      "lstanceTime" : "RunningDynamics % ground contact time/stance time (0 - 100%, requires running pod, HRM-run or HRM-tri)",
+      "lAverage3secSpeed" : "Speed averaged over the last 3 seconds in km/mile per hour ",
+      "lTotalAscentinmpermin" : "Vertical ascent averaged over the whole activity (in meters/minute or feet/minute depending on watch settings)",
+      "l10Powerzones" : "Use 10 power zones  instead of 5",
+      "l3secRE" : "Rolling average over the last 3 seconds of Running Effectiveness (as used by Steve Palladino)",
+      "lManPwrAlticorrect" : "Correction based on manual set altitude",
+      "lCadence" : "Cadence in steps per minute",
+      "lPwrAlticorrect" : "Correction based on altitude generated by barometer or GPS (watch decides independently which source it will be)",
+      "lTSS" : "Training Stress Score",
+      "lElevationLoss" : "Elevation loss ",
+      "lLinecolorPurple" : "Purple",
+      "lShowmetric" : "Show metric "
+    }
+  }
+}

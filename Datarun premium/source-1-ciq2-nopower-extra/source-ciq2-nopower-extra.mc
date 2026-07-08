@@ -12,7 +12,8 @@ class CiqView extends ExtramemView {
 
     //! Calculations we need to do every second even when the data field is not visible
     function compute(info) {
-        //! If enabled, switch the backlight on in order to make it stay on
+        ExtramemView.compute(info);
+		//! If enabled, switch the backlight on in order to make it stay on
         if (uBacklight) {
              Attention.backlight(true);
         }

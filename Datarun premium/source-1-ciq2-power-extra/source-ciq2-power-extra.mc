@@ -16,6 +16,7 @@ class CiqView extends ExtramemView {
 	var mIntensityFactor					= 0;
 	var mTTS								= 0;
 	var i 									= 0;
+	var dynIdx								= 1;
 	var setPowerWarning 					= 0;
 	var Garminfont = Ui.loadResource(Rez.Fonts.Garmin1);
 	var Power 								= [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
@@ -223,7 +224,8 @@ class CiqView extends ExtramemView {
 
     //! Calculations we need to do every second even when the data field is not visible
     function compute(info) {
-        currentHR = (info.currentHeartRate != null) ? info.currentHeartRate : 0;
+        ExtramemView.compute(info);
+		currentHR = (info.currentHeartRate != null) ? info.currentHeartRate : 0;
         maxHR1 = (currentHR > maxHR1) ? currentHR : maxHR1;
         if (currentHR > 0 and minHR1 == 0) {
         	minHR1 = currentHR;
@@ -445,84 +447,31 @@ class CiqView extends ExtramemView {
 
         		for (i = 1; i < 8; ++i) {
         			if (metric[i] == 109) {  
-        				rollgroundContactBalance[10] 								= rollgroundContactBalance[9];
-	            		rollgroundContactBalance[9] 								= rollgroundContactBalance[8];
-    	        		rollgroundContactBalance[8] 								= rollgroundContactBalance[7];
-        		    	rollgroundContactBalance[7] 								= rollgroundContactBalance[6];
-        			    rollgroundContactBalance[6] 								= rollgroundContactBalance[5];
-	        			rollgroundContactBalance[5] 								= rollgroundContactBalance[4];
- 			       		rollgroundContactBalance[4] 								= rollgroundContactBalance[3];
-        				rollgroundContactBalance[3] 								= rollgroundContactBalance[2];
-        				rollgroundContactBalance[2] 								= rollgroundContactBalance[1];
-        				rollgroundContactBalance[1] 								= groundContactBalance;
+        				rollgroundContactBalance[dynIdx] = groundContactBalance;
 						AveragerollgroundContactBalance10sec	= (rollgroundContactBalance[1]+rollgroundContactBalance[2]+rollgroundContactBalance[3]+rollgroundContactBalance[4]+rollgroundContactBalance[5]+rollgroundContactBalance[6]+rollgroundContactBalance[7]+rollgroundContactBalance[8]+rollgroundContactBalance[9]+rollgroundContactBalance[10])/10;
 	    			}
     				if (metric[i] == 110) {
-    					rollgroundContactTime[10] 						= rollgroundContactTime[9];
-	        			rollgroundContactTime[9] 						= rollgroundContactTime[8];
-    	    			rollgroundContactTime[8] 						= rollgroundContactTime[7];
-        				rollgroundContactTime[7] 						= rollgroundContactTime[6];
-	        			rollgroundContactTime[6] 						= rollgroundContactTime[5];
-	        			rollgroundContactTime[5] 						= rollgroundContactTime[4];
- 			       		rollgroundContactTime[4] 						= rollgroundContactTime[3];
-        				rollgroundContactTime[3] 						= rollgroundContactTime[2];
-        				rollgroundContactTime[2] 						= rollgroundContactTime[1];
-        				rollgroundContactTime[1] 						= groundContactTime;
+    					rollgroundContactTime[dynIdx] = groundContactTime;
 						AveragerollgroundContactTime10sec	= (rollgroundContactTime[1]+rollgroundContactTime[2]+rollgroundContactTime[3]+rollgroundContactTime[4]+rollgroundContactTime[5]+rollgroundContactTime[6]+rollgroundContactTime[7]+rollgroundContactTime[8]+rollgroundContactTime[9]+rollgroundContactTime[10])/10;	
 	    			}
 	    			if (metric[i] == 111) {
-	    				rollstanceTime[10] 								= rollstanceTime[9];
-		        		rollstanceTime[9] 								= rollstanceTime[8];
-	    	    		rollstanceTime[8] 								= rollstanceTime[7];
-    	    			rollstanceTime[7] 								= rollstanceTime[6];
-        				rollstanceTime[6] 								= rollstanceTime[5];
-        				rollstanceTime[5] 								= rollstanceTime[4];
- 		       			rollstanceTime[4] 								= rollstanceTime[3];
-        				rollstanceTime[3] 								= rollstanceTime[2];
-	        			rollstanceTime[2] 								= rollstanceTime[1];
-    	    			rollstanceTime[1] 								= stanceTime;
+	    				rollstanceTime[dynIdx] = stanceTime;
 						AveragerollstanceTime10sec	= (rollstanceTime[1]+rollstanceTime[2]+rollstanceTime[3]+rollstanceTime[4]+rollstanceTime[5]+rollstanceTime[6]+rollstanceTime[7]+rollstanceTime[8]+rollstanceTime[9]+rollstanceTime[10])/10;
     				}
     				if (metric[i] == 113) {
-	    				rollstepLength[10] 								= rollstepLength[9];
-		        		rollstepLength[9] 								= rollstepLength[8];
-    		    		rollstepLength[8] 								= rollstepLength[7];
-        				rollstepLength[7] 								= rollstepLength[6];
-        				rollstepLength[6] 								= rollstepLength[5];
-        				rollstepLength[5] 								= rollstepLength[4];
-	 		       		rollstepLength[4] 								= rollstepLength[3];
-    	    			rollstepLength[3] 								= rollstepLength[2];
-        				rollstepLength[2] 								= rollstepLength[1];
-        				rollstepLength[1] 								= stepLength;
+	    				rollstepLength[dynIdx] = stepLength;
 						AveragerollstepLength10sec	= (rollstepLength[1]+rollstepLength[2]+rollstepLength[3]+rollstepLength[4]+rollstepLength[5]+rollstepLength[6]+rollstepLength[7]+rollstepLength[8]+rollstepLength[9]+rollstepLength[10])/10; 
     				}
 	    			if (metric[i] == 114) { 
-    					rollverticalOscillation[10] 					= rollverticalOscillation[9];
-	    	    		rollverticalOscillation[9] 						= rollverticalOscillation[8];
-    	    			rollverticalOscillation[8] 						= rollverticalOscillation[7];
-        				rollverticalOscillation[7] 						= rollverticalOscillation[6];
-        				rollverticalOscillation[6] 						= rollverticalOscillation[5];
-	        			rollverticalOscillation[5] 						= rollverticalOscillation[4];
- 			       		rollverticalOscillation[4] 						= rollverticalOscillation[3];
-        				rollverticalOscillation[3] 						= rollverticalOscillation[2];
-        				rollverticalOscillation[2] 						= rollverticalOscillation[1];
-        				rollverticalOscillation[1] 						= verticalOscillation;
+    					rollverticalOscillation[dynIdx] = verticalOscillation;
 						AveragerollverticalOscillation10sec	= (rollverticalOscillation[1]+rollverticalOscillation[2]+rollverticalOscillation[3]+rollverticalOscillation[4]+rollverticalOscillation[5]+rollverticalOscillation[6]+rollverticalOscillation[7]+rollverticalOscillation[8]+rollverticalOscillation[9]+rollverticalOscillation[10])/10;
     				}
 	    			if (metric[i] == 115) {
-    					rollverticalRatio[10] 							= rollverticalRatio[9];
-	    	    		rollverticalRatio[9] 							= rollverticalRatio[8];
-    	    			rollverticalRatio[8] 							= rollverticalRatio[7];
-        				rollverticalRatio[7] 							= rollverticalRatio[6];
-        				rollverticalRatio[6] 							= rollverticalRatio[5];
-	        			rollverticalRatio[5] 							= rollverticalRatio[4];
- 			       		rollverticalRatio[4] 							= rollverticalRatio[3];
-        				rollverticalRatio[3] 							= rollverticalRatio[2];
-        				rollverticalRatio[2] 							= rollverticalRatio[1];
-        				rollverticalRatio[1] 							= verticalRatio;
+    					rollverticalRatio[dynIdx] = verticalRatio;
 						AveragerollverticalRatio10sec	= (rollverticalRatio[1]+rollverticalRatio[2]+rollverticalRatio[3]+rollverticalRatio[4]+rollverticalRatio[5]+rollverticalRatio[6]+rollverticalRatio[7]+rollverticalRatio[8]+rollverticalRatio[9]+rollverticalRatio[10])/10;
 					}
 				}
+				dynIdx = (dynIdx % 10) + 1;
 			}
 			           	
             //!Calculate lappower

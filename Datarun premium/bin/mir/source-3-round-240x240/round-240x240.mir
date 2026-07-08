@@ -1,0 +1,749 @@
+[ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Graphics,1,13,21]; @symbol_usingAlias = [Gfx,1,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [System,2,13,19]; @symbol_usingAlias = [Sys,2,23,26]; ]
+using Toybox.System as :Sys;
+[ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 5; @symbol_classdef = [DeviceView,5,6,16]; @symbol_extends<0> = [PowerView,5,25,34]; ]
+class DeviceView extends PowerView {
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 5; ]
+    <init> {
+    }
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 5; ]
+    static
+    <init> {
+    }
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 6; @position = 5; @symbol_vardef = [myTime,6,5,11]; ]
+    var myTime;
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 7; @position = 5; @symbol_vardef = [strTime,7,5,12]; ]
+    var strTime;
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 9; @symbol_functiondef = [initialize,9,13,23]; ]
+    function initialize() as Void {
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_9_26_11_4_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 10 8 ]
+        symbol [ PowerView %tmp.2 10 8 17 ];
+        %tmp.2 = getv ? :PowerView;
+        symbol [ initialize %tmp.3 10 18 28 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_9_26_11_4_stop:
+    }
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 13; @symbol_functiondef = [onUpdate,13,10,18]; @symbol_param<0> = [dc,13,19,21]; ]
+    function onUpdate(dc) {
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 14 2 ]
+        symbol [ PowerView %tmp.2 14 2 11 ];
+        %tmp.2 = getv ? :PowerView;
+        symbol [ onUpdate %tmp.3 14 12 20 ];
+        %tmp.3 = getv function %tmp.2 :onUpdate;
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 14 21 23 ];
+        invoke %tmp.2 %tmp.3(%tmp.4);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 17 8 ]
+        %tmp.5 = lgetv %dc;
+        symbol [ dc %tmp.5 17 8 10 ];
+        symbol [ setColor %tmp.6 17 11 19 ];
+        %tmp.6 = getv function %tmp.5 :setColor;
+        symbol [ mColourLine %tmp.8 17 20 31 ];
+        %tmp.8 = getv ? :mColourLine;
+        symbol [ Graphics %tmp.10 17 33 41 ];
+        %tmp.10 = getv ? :Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.11 17 42 59 ];
+        %tmp.11 = getv %tmp.10 :COLOR_TRANSPARENT;
+        invoke %tmp.5 %tmp.6(%tmp.8, %tmp.11);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 18 8 ]
+        %tmp.12 = lgetv %dc;
+        symbol [ dc %tmp.12 18 8 10 ];
+        symbol [ setPenWidth %tmp.13 18 11 22 ];
+        %tmp.13 = getv function %tmp.12 :setPenWidth;
+        %tmp.14 = 2;
+        invoke %tmp.12 %tmp.13(%tmp.14);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 21 8 ]
+        %tmp.15 = lgetv %dc;
+        symbol [ dc %tmp.15 21 8 10 ];
+        symbol [ drawLine %tmp.16 21 11 19 ];
+        %tmp.16 = getv function %tmp.15 :drawLine;
+        %tmp.17 = 40;
+        %tmp.18 = 28;
+        %tmp.19 = 200;
+        %tmp.20 = 28;
+        invoke %tmp.15 %tmp.16(%tmp.17, %tmp.18, %tmp.19, %tmp.20);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 22 8 ]
+        %tmp.21 = lgetv %dc;
+        symbol [ dc %tmp.21 22 8 10 ];
+        symbol [ drawLine %tmp.22 22 11 19 ];
+        %tmp.22 = getv function %tmp.21 :drawLine;
+        %tmp.23 = 0;
+        %tmp.24 = 92;
+        %tmp.25 = 237;
+        %tmp.26 = 92;
+        invoke %tmp.21 %tmp.22(%tmp.23, %tmp.24, %tmp.25, %tmp.26);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 23 8 ]
+        %tmp.27 = lgetv %dc;
+        symbol [ dc %tmp.27 23 8 10 ];
+        symbol [ drawLine %tmp.28 23 11 19 ];
+        %tmp.28 = getv function %tmp.27 :drawLine;
+        %tmp.29 = 0;
+        %tmp.30 = 156;
+        %tmp.31 = 237;
+        %tmp.32 = 156;
+        invoke %tmp.27 %tmp.28(%tmp.29, %tmp.30, %tmp.31, %tmp.32);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 26 8 ]
+        %tmp.33 = lgetv %dc;
+        symbol [ dc %tmp.33 26 8 10 ];
+        symbol [ drawLine %tmp.34 26 11 19 ];
+        %tmp.34 = getv function %tmp.33 :drawLine;
+        %tmp.35 = 119;
+        %tmp.36 = 29;
+        %tmp.37 = 119;
+        %tmp.38 = 92;
+        invoke %tmp.33 %tmp.34(%tmp.35, %tmp.36, %tmp.37, %tmp.38);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 29 8 ]
+        %tmp.39 = lgetv %dc;
+        symbol [ dc %tmp.39 29 8 10 ];
+        symbol [ drawLine %tmp.40 29 11 19 ];
+        %tmp.40 = getv function %tmp.39 :drawLine;
+        %tmp.41 = 73;
+        %tmp.42 = 92;
+        %tmp.43 = 73;
+        %tmp.44 = 156;
+        invoke %tmp.39 %tmp.40(%tmp.41, %tmp.42, %tmp.43, %tmp.44);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 30 8 ]
+        %tmp.45 = lgetv %dc;
+        symbol [ dc %tmp.45 30 8 10 ];
+        symbol [ drawLine %tmp.46 30 11 19 ];
+        %tmp.46 = getv function %tmp.45 :drawLine;
+        %tmp.47 = 164;
+        %tmp.48 = 92;
+        %tmp.49 = 164;
+        %tmp.50 = 156;
+        invoke %tmp.45 %tmp.46(%tmp.47, %tmp.48, %tmp.49, %tmp.50);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 33 8 ]
+        %tmp.51 = lgetv %dc;
+        symbol [ dc %tmp.51 33 8 10 ];
+        symbol [ drawLine %tmp.52 33 11 19 ];
+        %tmp.52 = getv function %tmp.51 :drawLine;
+        %tmp.53 = 119;
+        %tmp.54 = 156;
+        %tmp.55 = 119;
+        %tmp.56 = 219;
+        invoke %tmp.51 %tmp.52(%tmp.53, %tmp.54, %tmp.55, %tmp.56);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 36 8 ]
+        %tmp.57 = lgetv %dc;
+        symbol [ dc %tmp.57 36 8 10 ];
+        symbol [ drawLine %tmp.58 36 11 19 ];
+        %tmp.58 = getv function %tmp.57 :drawLine;
+        %tmp.59 = 53;
+        %tmp.60 = 219;
+        %tmp.61 = 187;
+        %tmp.62 = 219;
+        invoke %tmp.57 %tmp.58(%tmp.59, %tmp.60, %tmp.61, %tmp.62);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 39 8 ]
+        %tmp.63 = lgetv %dc;
+        symbol [ dc %tmp.63 39 8 10 ];
+        symbol [ setColor %tmp.64 39 11 19 ];
+        %tmp.64 = getv function %tmp.63 :setColor;
+        symbol [ mGPScolor %tmp.66 39 20 29 ];
+        %tmp.66 = getv ? :mGPScolor;
+        symbol [ Graphics %tmp.68 39 31 39 ];
+        %tmp.68 = getv ? :Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.69 39 40 57 ];
+        %tmp.69 = getv %tmp.68 :COLOR_TRANSPARENT;
+        invoke %tmp.63 %tmp.64(%tmp.66, %tmp.69);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 40 8 ]
+        %tmp.70 = lgetv %dc;
+        symbol [ dc %tmp.70 40 8 10 ];
+        symbol [ fillRectangle %tmp.71 40 11 24 ];
+        %tmp.71 = getv function %tmp.70 :fillRectangle;
+        %tmp.72 = 10;
+        %tmp.73 = 5;
+        %tmp.74 = 64;
+        %tmp.75 = 23;
+        invoke %tmp.70 %tmp.71(%tmp.72, %tmp.73, %tmp.74, %tmp.75);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 41 2 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_41_2_45_2_if_stmt:
+        symbol [ uMilClockAltern %tmp.77 41 6 21 ];
+        %tmp.77 = getv ? :uMilClockAltern;
+        %tmp.78 = 1;
+        %tmp.79 = eq %tmp.77 %tmp.78;
+        bf %tmp.79 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_41_2_45_2_if_else_false;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_41_2_45_2_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_41_28_43_2_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 42 5 ]
+        %tmp.80 = lgetv %dc;
+        symbol [ dc %tmp.80 42 5 7 ];
+        symbol [ fillRectangle %tmp.81 42 8 21 ];
+        %tmp.81 = getv function %tmp.80 :fillRectangle;
+        %tmp.82 = 183;
+        %tmp.83 = 5;
+        %tmp.84 = 55;
+        %tmp.85 = 23;
+        invoke %tmp.80 %tmp.81(%tmp.82, %tmp.83, %tmp.84, %tmp.85);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_41_28_43_2_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_41_2_45_2_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_41_2_45_2_if_else_false:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_43_9_45_2_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 44 5 ]
+        %tmp.86 = lgetv %dc;
+        symbol [ dc %tmp.86 44 5 7 ];
+        symbol [ fillRectangle %tmp.87 44 8 21 ];
+        %tmp.87 = getv function %tmp.86 :fillRectangle;
+        %tmp.88 = 165;
+        %tmp.89 = 5;
+        %tmp.90 = 55;
+        %tmp.91 = 23;
+        invoke %tmp.86 %tmp.87(%tmp.88, %tmp.89, %tmp.90, %tmp.91);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_43_9_45_2_stop:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_41_2_45_2_if_end:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 47 2 ]
+        %tmp.92 = lgetv %dc;
+        symbol [ dc %tmp.92 47 2 4 ];
+        symbol [ setColor %tmp.93 47 5 13 ];
+        %tmp.93 = getv function %tmp.92 :setColor;
+        symbol [ mColourFont %tmp.95 47 14 25 ];
+        %tmp.95 = getv ? :mColourFont;
+        symbol [ Graphics %tmp.97 47 27 35 ];
+        %tmp.97 = getv ? :Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.98 47 36 53 ];
+        %tmp.98 = getv %tmp.97 :COLOR_TRANSPARENT;
+        invoke %tmp.92 %tmp.93(%tmp.95, %tmp.98);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 49 2 ]
+        symbol [ Toybox %tmp.100 49 11 17 ];
+        %tmp.100 = getv ? :Toybox;
+        symbol [ System %tmp.101 49 18 24 ];
+        %tmp.101 = getv %tmp.100 :System;
+        symbol [ getClockTime %tmp.102 49 25 37 ];
+        %tmp.102 = getv function %tmp.101 :getClockTime;
+        %tmp.103 = invoke %tmp.101 %tmp.102();
+        symbol [ myTime ? 49 2 8 ];
+        putv self :myTime %tmp.103;
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 50 5 ]
+        symbol [ myTime %tmp.105 50 15 21 ];
+        %tmp.105 = getv ? :myTime;
+        symbol [ hour %tmp.106 50 22 26 ];
+        %tmp.106 = getv %tmp.105 :hour;
+        symbol [ format %tmp.107 50 27 33 ];
+        %tmp.107 = getv function %tmp.106 :format;
+        %tmp.108 = "%02d";
+        %tmp.109 = invoke %tmp.106 %tmp.107(%tmp.108);
+        %tmp.110 = ":";
+        %tmp.111 = add %tmp.109 %tmp.110;
+        symbol [ myTime %tmp.113 50 50 56 ];
+        %tmp.113 = getv ? :myTime;
+        symbol [ min %tmp.114 50 57 60 ];
+        %tmp.114 = getv %tmp.113 :min;
+        symbol [ format %tmp.115 50 61 67 ];
+        %tmp.115 = getv function %tmp.114 :format;
+        %tmp.116 = "%02d";
+        %tmp.117 = invoke %tmp.114 %tmp.115(%tmp.116);
+        %tmp.118 = add %tmp.111 %tmp.117;
+        symbol [ strTime ? 50 5 12 ];
+        putv self :strTime %tmp.118;
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 53 2 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_53_2_55_2_if_stmt:
+        symbol [ uMilClockAltern %tmp.120 53 6 21 ];
+        %tmp.120 = getv ? :uMilClockAltern;
+        %tmp.121 = 0;
+        %tmp.122 = eq %tmp.120 %tmp.121;
+        bf %tmp.122 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_53_2_55_2_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_53_2_55_2_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_53_28_55_2_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 54 3 ]
+        %tmp.123 = lgetv %dc;
+        symbol [ dc %tmp.123 54 3 5 ];
+        symbol [ drawText %tmp.124 54 6 14 ];
+        %tmp.124 = getv function %tmp.123 :drawText;
+        %tmp.125 = 120;
+        %tmp.126 = -4;
+        symbol [ Graphics %tmp.128 54 24 32 ];
+        %tmp.128 = getv ? :Graphics;
+        symbol [ FONT_MEDIUM %tmp.129 54 33 44 ];
+        %tmp.129 = getv %tmp.128 :FONT_MEDIUM;
+        symbol [ strTime %tmp.131 54 46 53 ];
+        %tmp.131 = getv ? :strTime;
+        symbol [ Graphics %tmp.133 54 55 63 ];
+        %tmp.133 = getv ? :Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.134 54 64 83 ];
+        %tmp.134 = getv %tmp.133 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.123 %tmp.124(%tmp.125, %tmp.126, %tmp.129, %tmp.131, %tmp.134);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_53_28_55_2_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_53_2_55_2_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_53_2_55_2_if_end:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 58 2 ]
+        for @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_test @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_incr @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_init:
+        [ "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_begin" "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_end" ]
+        %i.1 = local;
+        symbol [ i %i.1 58 11 12 ];
+        %tmp.135 = 1;
+        lputv %i.1 %tmp.135;
+        symbol [ i %i.1 58 11 12 ];
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_test:
+        %tmp.136 = lgetv %i.1;
+        symbol [ i %tmp.136 58 18 19 ];
+        %tmp.137 = 8;
+        %tmp.138 = lt %tmp.136 %tmp.137;
+        bf %tmp.138 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_begin:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_30_74_2_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 59 6 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_59_6_73_9_if_stmt:
+        %tmp.139 = lgetv %i.1;
+        symbol [ i %tmp.139 59 11 12 ];
+        %tmp.140 = 1;
+        %tmp.141 = eq %tmp.139 %tmp.140;
+        bf %tmp.141 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_59_6_73_9_if_false;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_59_6_73_9_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_59_20_61_9_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 60 7 ]
+        %tmp.142 = self;
+        symbol [ Formatting %tmp.143 60 7 17 ];
+        %tmp.143 = getv function %tmp.142 :Formatting;
+        %tmp.144 = lgetv %dc;
+        symbol [ dc %tmp.144 60 18 20 ];
+        %tmp.145 = lgetv %i.1;
+        symbol [ i %tmp.145 60 21 22 ];
+        symbol [ fieldValue %tmp.147 60 23 33 ];
+        %tmp.147 = getv ? :fieldValue;
+        %tmp.148 = lgetv %i.1;
+        symbol [ i %tmp.148 60 34 35 ];
+        %tmp.149 = agetv %tmp.147 %tmp.148;
+        symbol [ fieldFormat %tmp.151 60 37 48 ];
+        %tmp.151 = getv ? :fieldFormat;
+        %tmp.152 = lgetv %i.1;
+        symbol [ i %tmp.152 60 49 50 ];
+        %tmp.153 = agetv %tmp.151 %tmp.152;
+        symbol [ fieldLabel %tmp.155 60 52 62 ];
+        %tmp.155 = getv ? :fieldLabel;
+        %tmp.156 = lgetv %i.1;
+        symbol [ i %tmp.156 60 63 64 ];
+        %tmp.157 = agetv %tmp.155 %tmp.156;
+        %tmp.158 = "069,067,073,013,077,073,037";
+        invoke %tmp.142 %tmp.143(%tmp.144, %tmp.145, %tmp.149, %tmp.153, %tmp.157, %tmp.158);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_59_20_61_9_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_59_6_73_9_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_59_6_73_9_if_false:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 61 16 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_61_16_73_9_if_stmt:
+        %tmp.159 = lgetv %i.1;
+        symbol [ i %tmp.159 61 21 22 ];
+        %tmp.160 = 2;
+        %tmp.161 = eq %tmp.159 %tmp.160;
+        bf %tmp.161 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_61_16_73_9_if_false;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_61_16_73_9_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_61_30_63_9_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 62 7 ]
+        %tmp.162 = self;
+        symbol [ Formatting %tmp.163 62 7 17 ];
+        %tmp.163 = getv function %tmp.162 :Formatting;
+        %tmp.164 = lgetv %dc;
+        symbol [ dc %tmp.164 62 18 20 ];
+        %tmp.165 = lgetv %i.1;
+        symbol [ i %tmp.165 62 21 22 ];
+        symbol [ fieldValue %tmp.167 62 23 33 ];
+        %tmp.167 = getv ? :fieldValue;
+        %tmp.168 = lgetv %i.1;
+        symbol [ i %tmp.168 62 34 35 ];
+        %tmp.169 = agetv %tmp.167 %tmp.168;
+        symbol [ fieldFormat %tmp.171 62 37 48 ];
+        %tmp.171 = getv ? :fieldFormat;
+        %tmp.172 = lgetv %i.1;
+        symbol [ i %tmp.172 62 49 50 ];
+        %tmp.173 = agetv %tmp.171 %tmp.172;
+        symbol [ fieldLabel %tmp.175 62 52 62 ];
+        %tmp.175 = getv ? :fieldLabel;
+        %tmp.176 = lgetv %i.1;
+        symbol [ i %tmp.176 62 63 64 ];
+        %tmp.177 = agetv %tmp.175 %tmp.176;
+        %tmp.178 = "170,067,180,121,077,167,037";
+        invoke %tmp.162 %tmp.163(%tmp.164, %tmp.165, %tmp.169, %tmp.173, %tmp.177, %tmp.178);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_61_30_63_9_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_61_16_73_9_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_61_16_73_9_if_false:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 63 16 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_63_16_73_9_if_stmt:
+        %tmp.179 = lgetv %i.1;
+        symbol [ i %tmp.179 63 21 22 ];
+        %tmp.180 = 3;
+        %tmp.181 = eq %tmp.179 %tmp.180;
+        bf %tmp.181 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_63_16_73_9_if_false;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_63_16_73_9_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_63_30_65_9_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 64 7 ]
+        %tmp.182 = self;
+        symbol [ Formatting %tmp.183 64 7 17 ];
+        %tmp.183 = getv function %tmp.182 :Formatting;
+        %tmp.184 = lgetv %dc;
+        symbol [ dc %tmp.184 64 18 20 ];
+        %tmp.185 = lgetv %i.1;
+        symbol [ i %tmp.185 64 21 22 ];
+        symbol [ fieldValue %tmp.187 64 23 33 ];
+        %tmp.187 = getv ? :fieldValue;
+        %tmp.188 = lgetv %i.1;
+        symbol [ i %tmp.188 64 34 35 ];
+        %tmp.189 = agetv %tmp.187 %tmp.188;
+        symbol [ fieldFormat %tmp.191 64 37 48 ];
+        %tmp.191 = getv ? :fieldFormat;
+        %tmp.192 = lgetv %i.1;
+        symbol [ i %tmp.192 64 49 50 ];
+        %tmp.193 = agetv %tmp.191 %tmp.192;
+        symbol [ fieldLabel %tmp.195 64 52 62 ];
+        %tmp.195 = getv ? :fieldLabel;
+        %tmp.196 = lgetv %i.1;
+        symbol [ i %tmp.196 64 63 64 ];
+        %tmp.197 = agetv %tmp.195 %tmp.196;
+        %tmp.198 = "036,131,000,000,000,036,101";
+        invoke %tmp.182 %tmp.183(%tmp.184, %tmp.185, %tmp.189, %tmp.193, %tmp.197, %tmp.198);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_63_30_65_9_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_63_16_73_9_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_63_16_73_9_if_false:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 65 16 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_65_16_73_9_if_stmt:
+        %tmp.199 = lgetv %i.1;
+        symbol [ i %tmp.199 65 21 22 ];
+        %tmp.200 = 4;
+        %tmp.201 = eq %tmp.199 %tmp.200;
+        bf %tmp.201 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_65_16_73_9_if_false;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_65_16_73_9_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_65_30_67_9_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 66 7 ]
+        %tmp.202 = self;
+        symbol [ Formatting %tmp.203 66 7 17 ];
+        %tmp.203 = getv function %tmp.202 :Formatting;
+        %tmp.204 = lgetv %dc;
+        symbol [ dc %tmp.204 66 18 20 ];
+        %tmp.205 = lgetv %i.1;
+        symbol [ i %tmp.205 66 21 22 ];
+        symbol [ fieldValue %tmp.207 66 23 33 ];
+        %tmp.207 = getv ? :fieldValue;
+        %tmp.208 = lgetv %i.1;
+        symbol [ i %tmp.208 66 34 35 ];
+        %tmp.209 = agetv %tmp.207 %tmp.208;
+        symbol [ fieldFormat %tmp.211 66 37 48 ];
+        %tmp.211 = getv ? :fieldFormat;
+        %tmp.212 = lgetv %i.1;
+        symbol [ i %tmp.212 66 49 50 ];
+        %tmp.213 = agetv %tmp.211 %tmp.212;
+        symbol [ fieldLabel %tmp.215 66 52 62 ];
+        %tmp.215 = getv ? :fieldLabel;
+        %tmp.216 = lgetv %i.1;
+        symbol [ i %tmp.216 66 63 64 ];
+        %tmp.217 = agetv %tmp.215 %tmp.216;
+        %tmp.218 = "118,131,000,000,000,118,101";
+        invoke %tmp.202 %tmp.203(%tmp.204, %tmp.205, %tmp.209, %tmp.213, %tmp.217, %tmp.218);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_65_30_67_9_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_65_16_73_9_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_65_16_73_9_if_false:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 67 16 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_67_16_73_9_if_stmt:
+        %tmp.219 = lgetv %i.1;
+        symbol [ i %tmp.219 67 21 22 ];
+        %tmp.220 = 5;
+        %tmp.221 = eq %tmp.219 %tmp.220;
+        bf %tmp.221 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_67_16_73_9_if_false;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_67_16_73_9_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_67_30_69_9_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 68 7 ]
+        %tmp.222 = self;
+        symbol [ Formatting %tmp.223 68 7 17 ];
+        %tmp.223 = getv function %tmp.222 :Formatting;
+        %tmp.224 = lgetv %dc;
+        symbol [ dc %tmp.224 68 18 20 ];
+        %tmp.225 = lgetv %i.1;
+        symbol [ i %tmp.225 68 21 22 ];
+        symbol [ fieldValue %tmp.227 68 23 33 ];
+        %tmp.227 = getv ? :fieldValue;
+        %tmp.228 = lgetv %i.1;
+        symbol [ i %tmp.228 68 34 35 ];
+        %tmp.229 = agetv %tmp.227 %tmp.228;
+        symbol [ fieldFormat %tmp.231 68 37 48 ];
+        %tmp.231 = getv ? :fieldFormat;
+        %tmp.232 = lgetv %i.1;
+        symbol [ i %tmp.232 68 49 50 ];
+        %tmp.233 = agetv %tmp.231 %tmp.232;
+        symbol [ fieldLabel %tmp.235 68 52 62 ];
+        %tmp.235 = getv ? :fieldLabel;
+        %tmp.236 = lgetv %i.1;
+        symbol [ i %tmp.236 68 63 64 ];
+        %tmp.237 = agetv %tmp.235 %tmp.236;
+        %tmp.238 = "202,131,000,000,000,201,101";
+        invoke %tmp.222 %tmp.223(%tmp.224, %tmp.225, %tmp.229, %tmp.233, %tmp.237, %tmp.238);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_67_30_69_9_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_67_16_73_9_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_67_16_73_9_if_false:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 69 16 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_69_16_73_9_if_stmt:
+        %tmp.239 = lgetv %i.1;
+        symbol [ i %tmp.239 69 21 22 ];
+        %tmp.240 = 6;
+        %tmp.241 = eq %tmp.239 %tmp.240;
+        bf %tmp.241 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_69_16_73_9_if_false;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_69_16_73_9_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_69_30_71_9_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 70 7 ]
+        %tmp.242 = self;
+        symbol [ Formatting %tmp.243 70 7 17 ];
+        %tmp.243 = getv function %tmp.242 :Formatting;
+        %tmp.244 = lgetv %dc;
+        symbol [ dc %tmp.244 70 18 20 ];
+        %tmp.245 = lgetv %i.1;
+        symbol [ i %tmp.245 70 21 22 ];
+        symbol [ fieldValue %tmp.247 70 23 33 ];
+        %tmp.247 = getv ? :fieldValue;
+        %tmp.248 = lgetv %i.1;
+        symbol [ i %tmp.248 70 34 35 ];
+        %tmp.249 = agetv %tmp.247 %tmp.248;
+        symbol [ fieldFormat %tmp.251 70 37 48 ];
+        %tmp.251 = getv ? :fieldFormat;
+        %tmp.252 = lgetv %i.1;
+        symbol [ i %tmp.252 70 49 50 ];
+        %tmp.253 = agetv %tmp.251 %tmp.252;
+        symbol [ fieldLabel %tmp.255 70 52 62 ];
+        %tmp.255 = getv ? :fieldLabel;
+        %tmp.256 = lgetv %i.1;
+        symbol [ i %tmp.256 70 63 64 ];
+        %tmp.257 = agetv %tmp.255 %tmp.256;
+        %tmp.258 = "070,177,073,014,170,080,207";
+        invoke %tmp.242 %tmp.243(%tmp.244, %tmp.245, %tmp.249, %tmp.253, %tmp.257, %tmp.258);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_69_30_71_9_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_69_16_73_9_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_69_16_73_9_if_false:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 71 16 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_71_16_73_9_if_stmt:
+        %tmp.259 = lgetv %i.1;
+        symbol [ i %tmp.259 71 21 22 ];
+        %tmp.260 = 7;
+        %tmp.261 = eq %tmp.259 %tmp.260;
+        bf %tmp.261 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_71_16_73_9_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_71_16_73_9_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_71_30_73_9_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 72 7 ]
+        %tmp.262 = self;
+        symbol [ Formatting %tmp.263 72 7 17 ];
+        %tmp.263 = getv function %tmp.262 :Formatting;
+        %tmp.264 = lgetv %dc;
+        symbol [ dc %tmp.264 72 18 20 ];
+        %tmp.265 = lgetv %i.1;
+        symbol [ i %tmp.265 72 21 22 ];
+        symbol [ fieldValue %tmp.267 72 23 33 ];
+        %tmp.267 = getv ? :fieldValue;
+        %tmp.268 = lgetv %i.1;
+        symbol [ i %tmp.268 72 34 35 ];
+        %tmp.269 = agetv %tmp.267 %tmp.268;
+        symbol [ fieldFormat %tmp.271 72 37 48 ];
+        %tmp.271 = getv ? :fieldFormat;
+        %tmp.272 = lgetv %i.1;
+        symbol [ i %tmp.272 72 49 50 ];
+        %tmp.273 = agetv %tmp.271 %tmp.272;
+        symbol [ fieldLabel %tmp.275 72 52 62 ];
+        %tmp.275 = getv ? :fieldLabel;
+        %tmp.276 = lgetv %i.1;
+        symbol [ i %tmp.276 72 63 64 ];
+        %tmp.277 = agetv %tmp.275 %tmp.276;
+        %tmp.278 = "170,177,180,121,185,157,207";
+        invoke %tmp.262 %tmp.263(%tmp.264, %tmp.265, %tmp.269, %tmp.273, %tmp.277, %tmp.278);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_71_30_73_9_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_71_16_73_9_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_71_16_73_9_if_end:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_69_16_73_9_if_end:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_67_16_73_9_if_end:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_65_16_73_9_if_end:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_63_16_73_9_if_end:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_61_16_73_9_if_end:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_59_6_73_9_if_end:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_30_74_2_stop:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_incr:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 58 ]
+        %tmp.281 = lgetv %i.1;
+        symbol [ i %tmp.281 58 27 28 ];
+        %tmp.282 = add %tmp.281 1;
+        lputv %i.1 %tmp.282;
+        symbol [ i %i.1 58 27 28 ];
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_test;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_58_2_74_2_for_end:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 76 2 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_76_2_81_2_if_stmt:
+        symbol [ jTimertime %tmp.284 76 6 16 ];
+        %tmp.284 = getv ? :jTimertime;
+        %tmp.285 = 0;
+        %tmp.286 = eq %tmp.284 %tmp.285;
+        bf %tmp.286 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_76_2_81_2_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_76_2_81_2_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_76_23_81_2_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 77 6 ]
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_77_6_80_6_if_stmt:
+        symbol [ uShowRedClock %tmp.288 77 10 23 ];
+        %tmp.288 = getv ? :uShowRedClock;
+        %tmp.289 = true;
+        %tmp.290 = eq %tmp.288 %tmp.289;
+        bf %tmp.290 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_77_6_80_6_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_77_6_80_6_if_true:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_77_33_80_6_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 78 7 ]
+        %tmp.291 = lgetv %dc;
+        symbol [ dc %tmp.291 78 7 9 ];
+        symbol [ setColor %tmp.292 78 10 18 ];
+        %tmp.292 = getv function %tmp.291 :setColor;
+        symbol [ Graphics %tmp.294 78 19 27 ];
+        %tmp.294 = getv ? :Graphics;
+        symbol [ COLOR_RED %tmp.295 78 28 37 ];
+        %tmp.295 = getv %tmp.294 :COLOR_RED;
+        symbol [ Graphics %tmp.297 78 39 47 ];
+        %tmp.297 = getv ? :Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.298 78 48 65 ];
+        %tmp.298 = getv %tmp.297 :COLOR_TRANSPARENT;
+        invoke %tmp.291 %tmp.292(%tmp.295, %tmp.298);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 79 4 ]
+        %tmp.299 = lgetv %dc;
+        symbol [ dc %tmp.299 79 4 6 ];
+        symbol [ drawText %tmp.300 79 7 15 ];
+        %tmp.300 = getv function %tmp.299 :drawText;
+        %tmp.301 = 120;
+        %tmp.302 = 160;
+        symbol [ Graphics %tmp.304 79 26 34 ];
+        %tmp.304 = getv ? :Graphics;
+        symbol [ FONT_MEDIUM %tmp.305 79 35 46 ];
+        %tmp.305 = getv %tmp.304 :FONT_MEDIUM;
+        symbol [ strTime %tmp.307 79 48 55 ];
+        %tmp.307 = getv ? :strTime;
+        symbol [ Graphics %tmp.309 79 57 65 ];
+        %tmp.309 = getv ? :Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.310 79 66 85 ];
+        %tmp.310 = getv %tmp.309 :TEXT_JUSTIFY_CENTER;
+        invoke %tmp.299 %tmp.300(%tmp.301, %tmp.302, %tmp.305, %tmp.307, %tmp.310);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_77_33_80_6_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_77_6_80_6_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_77_6_80_6_if_end:
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_76_23_81_2_stop:
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_76_2_81_2_if_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_76_2_81_2_if_end:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 84 3 ]
+        [ "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_start" "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_stop" ]
+        %stats.2 = local;
+        symbol [ stats %stats.2 84 7 12 ];
+        symbol [ Sys %tmp.311 84 15 18 ];
+        %tmp.311 = getm $.Toybox.System;
+        symbol [ getSystemStats %tmp.312 84 19 33 ];
+        %tmp.312 = getv function %tmp.311 :getSystemStats;
+        %tmp.313 = invoke %tmp.311 %tmp.312();
+        lputv %stats.2 %tmp.313;
+        symbol [ stats %stats.2 84 7 12 ];
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 85 2 ]
+        [ "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_start" "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_stop" ]
+        %pwr.3 = local;
+        symbol [ pwr %pwr.3 85 6 9 ];
+        %tmp.314 = lgetv %stats.2;
+        symbol [ stats %tmp.314 85 12 17 ];
+        symbol [ battery %tmp.315 85 18 25 ];
+        %tmp.315 = getv %tmp.314 :battery;
+        lputv %pwr.3 %tmp.315;
+        symbol [ pwr %pwr.3 85 6 9 ];
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 86 2 ]
+        [ "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_start" "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_stop" ]
+        %mBattcolor.4 = local;
+        symbol [ mBattcolor %mBattcolor.4 86 6 16 ];
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_begin:
+        %tmp.316 = lgetv %pwr.3;
+        symbol [ pwr %tmp.316 86 20 23 ];
+        %tmp.317 = 15;
+        %tmp.318 = gt %tmp.316 %tmp.317;
+        bf %tmp.318 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_else_false;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_true:
+        symbol [ mColourFont %tmp.320 86 32 43 ];
+        %tmp.320 = getv ? :mColourFont;
+        push %tmp.320;
+        goto @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_end;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_else_false:
+        symbol [ Graphics %tmp.322 86 46 54 ];
+        %tmp.322 = getv ? :Graphics;
+        symbol [ COLOR_RED %tmp.323 86 55 64 ];
+        %tmp.323 = getv %tmp.322 :COLOR_RED;
+        push %tmp.323;
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_end:
+        %tmp.324 = phi [%tmp.318 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_begin] [%tmp.320 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_true] [%tmp.323 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_else_false] [%tmp.324 @Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_86_19_86_55_end];
+        lputv %mBattcolor.4 %tmp.324;
+        symbol [ mBattcolor %mBattcolor.4 86 6 16 ];
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 87 2 ]
+        %tmp.325 = lgetv %dc;
+        symbol [ dc %tmp.325 87 2 4 ];
+        symbol [ setColor %tmp.326 87 5 13 ];
+        %tmp.326 = getv function %tmp.325 :setColor;
+        %tmp.327 = lgetv %mBattcolor.4;
+        symbol [ mBattcolor %tmp.327 87 14 24 ];
+        symbol [ Graphics %tmp.329 87 26 34 ];
+        %tmp.329 = getv ? :Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.330 87 35 52 ];
+        %tmp.330 = getv %tmp.329 :COLOR_TRANSPARENT;
+        invoke %tmp.325 %tmp.326(%tmp.327, %tmp.330);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 88 2 ]
+        %tmp.331 = lgetv %dc;
+        symbol [ dc %tmp.331 88 2 4 ];
+        symbol [ fillRectangle %tmp.332 88 5 18 ];
+        %tmp.332 = getv function %tmp.331 :fillRectangle;
+        %tmp.333 = 92;
+        %tmp.334 = 222;
+        %tmp.335 = 54;
+        %tmp.336 = 15;
+        invoke %tmp.331 %tmp.332(%tmp.333, %tmp.334, %tmp.335, %tmp.336);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 89 2 ]
+        %tmp.337 = lgetv %dc;
+        symbol [ dc %tmp.337 89 2 4 ];
+        symbol [ fillRectangle %tmp.338 89 5 18 ];
+        %tmp.338 = getv function %tmp.337 :fillRectangle;
+        %tmp.339 = 146;
+        %tmp.340 = 225;
+        %tmp.341 = 3;
+        %tmp.342 = 8;
+        invoke %tmp.337 %tmp.338(%tmp.339, %tmp.340, %tmp.341, %tmp.342);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 91 2 ]
+        %tmp.343 = lgetv %dc;
+        symbol [ dc %tmp.343 91 2 4 ];
+        symbol [ setColor %tmp.344 91 5 13 ];
+        %tmp.344 = getv function %tmp.343 :setColor;
+        symbol [ mColourBackGround %tmp.346 91 14 31 ];
+        %tmp.346 = getv ? :mColourBackGround;
+        symbol [ Graphics %tmp.348 91 33 41 ];
+        %tmp.348 = getv ? :Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.349 91 42 59 ];
+        %tmp.349 = getv %tmp.348 :COLOR_TRANSPARENT;
+        invoke %tmp.343 %tmp.344(%tmp.346, %tmp.349);
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 92 2 ]
+        [ "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_start" "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_stop" ]
+        %Startstatuspwrbr.5 = local;
+        symbol [ Startstatuspwrbr %Startstatuspwrbr.5 92 6 22 ];
+        %tmp.350 = 94;
+        %tmp.351 = lgetv %pwr.3;
+        symbol [ pwr %tmp.351 92 30 33 ];
+        %tmp.352 = 0.5;
+        %tmp.353 = mul %tmp.351 %tmp.352;
+        %tmp.354 = add %tmp.350 %tmp.353;
+        lputv %Startstatuspwrbr.5 %tmp.354;
+        symbol [ Startstatuspwrbr %Startstatuspwrbr.5 92 6 22 ];
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 93 2 ]
+        [ "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_start" "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_stop" ]
+        %Endstatuspwrbr.6 = local;
+        symbol [ Endstatuspwrbr %Endstatuspwrbr.6 93 6 20 ];
+        %tmp.355 = 50;
+        %tmp.356 = lgetv %pwr.3;
+        symbol [ pwr %tmp.356 93 28 31 ];
+        %tmp.357 = 0.5;
+        %tmp.358 = mul %tmp.356 %tmp.357;
+        %tmp.359 = sub %tmp.355 %tmp.358;
+        lputv %Endstatuspwrbr.6 %tmp.359;
+        symbol [ Endstatuspwrbr %Endstatuspwrbr.6 93 6 20 ];
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc" 94 2 ]
+        %tmp.360 = lgetv %dc;
+        symbol [ dc %tmp.360 94 2 4 ];
+        symbol [ fillRectangle %tmp.361 94 5 18 ];
+        %tmp.361 = getv function %tmp.360 :fillRectangle;
+        %tmp.362 = lgetv %Startstatuspwrbr.5;
+        symbol [ Startstatuspwrbr %tmp.362 94 19 35 ];
+        %tmp.363 = 224;
+        %tmp.364 = lgetv %Endstatuspwrbr.6;
+        symbol [ Endstatuspwrbr %tmp.364 94 42 56 ];
+        %tmp.365 = 11;
+        invoke %tmp.360 %tmp.361(%tmp.362, %tmp.363, %tmp.364, %tmp.365);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_3_round_240x240_round_240x240_mc_13_23_95_1_stop:
+    }
+}
+[ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-3-round-240x240\round-240x240.mc"; @line = 1; ]
+<init> {
+}

@@ -30,6 +30,7 @@ class ExtramemView extends DatarunpremiumView {
 	var Z4color 							= Graphics.COLOR_GREEN;
 	var Z5color 							= Graphics.COLOR_RED;
 	var Z6color 							= Graphics.COLOR_PURPLE;
+	var mfillColour 						= Graphics.COLOR_LT_GRAY;
 	var disablelabel 						= [1, 2, 3, 4, 5, 6, 7, 8];
 	var maxHR								= 999;
 	var kCalories							= 0;
@@ -89,7 +90,8 @@ class ExtramemView extends DatarunpremiumView {
 	var HR1									= 0; 
     var HR2									= 0;
     var HR3									= 0;
-    var mGPScolor							= Graphics.COLOR_LT_GRAY;
+    var	AverageHR3sec                       = 0;
+	var mGPScolor							= Graphics.COLOR_LT_GRAY;
     var GPSAccuracy							= "null";
     var screenWidth 						= mySettings.screenWidth;
     hidden var Vertgradsmoothed             = 0;
@@ -120,6 +122,7 @@ class ExtramemView extends DatarunpremiumView {
 			dynamics = new Toybox.AntPlus.RunningDynamics(null);
 		}
 		
+		var i;
 		for (i = 1; i < 11; ++i) {
 			rollgroundContactBalance[i] = 0;
 			rollgroundContactTime[i] = 0;
@@ -129,7 +132,6 @@ class ExtramemView extends DatarunpremiumView {
 			rollverticalRatio[i] = 0;
 		}
 		
-		var i; 
 		for (i = 1; i < 33; ++i) {
 			VertPace[i] = 0;
 		}       
@@ -186,22 +188,9 @@ class ExtramemView extends DatarunpremiumView {
 		
     }
 
-	function onUpdate(dc) {
-		//! call the parent onUpdate to do the base logic
-		DatarunpremiumView.onUpdate(dc);
-		
-		tempeTemp = (Storage.getValue("mytemp") != null) ? Storage.getValue("mytemp") : 0;		
-        
-        //! Paint background
-        if (mySettings.screenWidth == 416 and mySettings.screenHeight == 416 ) {
-			dc.setColor(mColourBackGround, Graphics.COLOR_TRANSPARENT);
-			dc.fillRectangle (0, 0, 416, 416);
-		} else {
-			dc.setColor(mColourBackGround, Graphics.COLOR_TRANSPARENT);
-			dc.fillRectangle (0, 0, 280, 280);
-        }
-        
-        //! Calculate lap (Cadence) time
+	function compute(info) {
+        DatarunpremiumView.compute(info);
+		//! Calculate lap (Cadence) time
         mLapTimerTimeCadence 	= mCadenceTime - mLastLapTimeCadenceMarker;
         var mLapElapsedCadence 	= mElapsedCadence - mLastLapCadenceMarker;
 		AverageCadence 			= Math.round((mCadenceTime != 0) ? mElapsedCadence/mCadenceTime : 0);  		
@@ -209,7 +198,7 @@ class ExtramemView extends DatarunpremiumView {
 		LastLapCadence			= (mLastLapTimerTime != 0) ? Math.round(mLastLapElapsedCadence/mLastLapTimerTime) : 0;
        
 		//! Calculation of rolling average of pace
-		var info = Activity.getActivityInfo();
+
 		var zeroValueSecs = 0;
 
 		if (counterPace < 1) {
@@ -245,10 +234,28 @@ class ExtramemView extends DatarunpremiumView {
         mRacetime = mRacehour*3600 + mRacemin*60 + mRacesec;
 	
         //!Calculate 3 sec rolling HR
-        		HR3 					= HR2;
-        		HR2 					= HR1;
-				HR1						= currentHR; 
-		var	AverageHR3sec= (HR1+HR2+HR3)/3;
+        HR3 					= HR2;
+        HR2 					= HR1;
+		HR1						= currentHR; 
+		AverageHR3sec           = (HR1+HR2+HR3)/3;
+	}
+
+	function onUpdate(dc) {
+		//! call the parent onUpdate to do the base logic
+		DatarunpremiumView.onUpdate(dc);
+		
+		tempeTemp = (Storage.getValue("mytemp") != null) ? Storage.getValue("mytemp") : 0;		
+        
+        //! Paint background
+        if (mySettings.screenWidth == 416 and mySettings.screenHeight == 416 ) {
+			dc.setColor(mColourBackGround, Graphics.COLOR_TRANSPARENT);
+			dc.fillRectangle (0, 0, 416, 416);
+		} else {
+			dc.setColor(mColourBackGround, Graphics.COLOR_TRANSPARENT);
+			dc.fillRectangle (0, 0, 280, 280);
+        }
+        
+		var info = Activity.getActivityInfo();
 	
 		var sensorIter = getIterator();
 		maxHR = uHrZones[5];

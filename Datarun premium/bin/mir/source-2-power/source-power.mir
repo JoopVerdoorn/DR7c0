@@ -1,0 +1,50 @@
+[ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc"; @line = 1; @symbol_usingdef<0> = [Toybox,1,6,12]; @symbol_usingdef<1> = [Attention,1,13,22]; ]
+using Toybox.Attention;
+[ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc"; @line = 3; @symbol_classdef = [PowerView,3,6,15]; @symbol_extends<0> = [CiqView,3,24,31]; ]
+class PowerView extends CiqView {
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc"; @line = 3; ]
+    <init> {
+    }
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc"; @line = 3; ]
+    static
+    <init> {
+    }
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc"; @line = 5; @symbol_functiondef = [initialize,5,13,23]; ]
+    function initialize() as Void {
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_2_power_source_power_mc_5_26_8_4_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc" 6 8 ]
+        symbol [ CiqView %tmp.2 6 8 15 ];
+        %tmp.2 = getv ? :CiqView;
+        symbol [ initialize %tmp.3 6 16 26 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc" 7 8 ]
+        [ "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_2_power_source_power_mc_5_26_8_4_start" "Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_2_power_source_power_mc_5_26_8_4_stop" ]
+        %mApp.1 = local;
+        symbol [ mApp %mApp.1 7 12 16 ];
+        symbol [ Application %tmp.5 7 19 30 ];
+        %tmp.5 = getv ? :Application;
+        symbol [ getApp %tmp.6 7 31 37 ];
+        %tmp.6 = getv function %tmp.5 :getApp;
+        %tmp.7 = invoke %tmp.5 %tmp.6();
+        lputv %mApp.1 %tmp.7;
+        symbol [ mApp %mApp.1 7 12 16 ];
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_2_power_source_power_mc_5_26_8_4_stop:
+    }
+    [ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc"; @line = 10; @symbol_functiondef = [onUpdate,10,10,18]; @symbol_param<0> = [dc,10,19,21]; ]
+    function onUpdate(dc) {
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_2_power_source_power_mc_10_23_13_1_start:
+[ "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc" 12 2 ]
+        symbol [ CiqView %tmp.2 12 2 9 ];
+        %tmp.2 = getv ? :CiqView;
+        symbol [ onUpdate %tmp.3 12 10 18 ];
+        %tmp.3 = getv function %tmp.2 :onUpdate;
+        %tmp.4 = lgetv %dc;
+        symbol [ dc %tmp.4 12 19 21 ];
+        invoke %tmp.2 %tmp.3(%tmp.4);
+Z__Documents_Softwareontwikkeling_Garmin_IQ_ontwikkeling_VSCode_Win_in_Ubuntu_Simple_watchface_Simple_watchface_source_2_power_source_power_mc_10_23_13_1_stop:
+    }
+}
+[ @file = "Z:\Documents\Softwareontwikkeling\Garmin IQ ontwikkeling\VSCode-Win-in-Ubuntu\Simple_watchface\Simple_watchface\source-2-power\source-power.mc"; @line = 1; ]
+<init> {
+}

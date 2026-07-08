@@ -10,6 +10,10 @@ class DatarunpremiumApp extends Toybox.Application.AppBase {
         AppBase.initialize();
     }
 
+	function onSettingsChanged() {
+		WatchUi.requestUpdate();
+	}
+
     //! Return the initial view of your application here
     function getInitialView() {
         if(Toybox.System has :ServiceDelegate) {
@@ -166,10 +170,9 @@ class DatarunpremiumView extends Ui.DataField {
         mStartStopPushed = (info.elapsedTime != null) ? info.elapsedTime : 0;
     }
     
-    //!! this is called whenever the screen needs to be updated
-    function onUpdate(dc) {
+    function compute(info) {
         //! Calculate lap (HR) time
-		var info = Activity.getActivityInfo();
+		//! var info = Activity.getActivityInfo();
 
         mLapTimerTimeHR = mHeartrateTime - mLastLapTimeHRMarker;
         var mLapElapsedHeartrate = mElapsedHeartrate - mLastLapHeartrateMarker;
@@ -230,6 +233,11 @@ class DatarunpremiumView extends Ui.DataField {
             	}
             }
         }
+	}
+
+	//!! this is called whenever the screen needs to be updated
+	function onUpdate(dc) {
+		var info = Activity.getActivityInfo();
 
 		//!Fill field metrics
 		currentHR = (info.currentHeartRate != null) ? info.currentHeartRate : 0;
